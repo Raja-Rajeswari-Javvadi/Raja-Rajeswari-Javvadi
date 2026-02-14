@@ -42,7 +42,7 @@ I’m passionate about crafting sleek UIs, building real-world web apps, and dig
 - 💬 **Ask me about:** HTML | CSS | Bootstrap | GitHub | Python | C  
 - 📫 **Email me at:** rajeswari.javvadi@sasi.ac.in  
 - 🌐 **Portfolio:** [Click to Visit 🚀](https://raja-rajeswari-javvadi.github.io/My-Portfolio/)  
-- 📄 **Resume:** [View PDF 📎](https://ik.imagekit.io/fu4uxhoyq/WEB%20DEVELOPER.pdf?updatedAt=1740669345758)  
+- 📄 **Resume:** [View PDF 📎](https://drive.google.com/file/d/1b5DdCOEbdvsTRi_lqeglMydxoreqZuvP/view?usp=sharing)  
 - ⚡ Fun fact: *I turn ☕ into code and projects into reality!*
 
 ---
