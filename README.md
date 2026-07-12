@@ -35,7 +35,7 @@ me.say_hi()
 
 ## 🌟 About Me
 
-Hey there! I'm **Raja Rajeswari Javvadi**, a final-year B.Tech student specializing in **Data Science** at SITE'26.  
+Hey there! I'm **Raja Rajeswari Javvadi**, a recent B.Tech graduate specializing in **Data Science** at SITE'26.  
 I’m passionate about crafting sleek UIs, building real-world web apps, and digging deep into data insights.
 
 - 🌱 **Currently Learning:** JavaScript | Tailwind CSS | MERN Stack | Data Science tools  
