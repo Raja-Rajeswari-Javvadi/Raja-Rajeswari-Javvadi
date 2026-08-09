@@ -1,245 +1,366 @@
 ````markdown
-# 👋 Hey, I'm Raja Rajeswari Javvadi!
+<div align="center">
 
-### 🚀 Aspiring Software Engineer | Python Developer | AI & Generative AI | Full Stack Development
+<!-- 🌸 GIRL CODING ANIMATION -->
+<img src="YOUR_GIRL_CODING_GIF_URL" width="420" alt="Girl coding animation"/>
 
-> 💡 *I enjoy turning ideas into working software and learning something new with every project I build.*
+<br>
 
-I'm a **B.Tech CSE – Data Science graduate** passionate about **Software Development, Artificial Intelligence, Generative AI, and Full Stack Development**.
+# 👋 Hey, I'm **Raja Rajeswari Javvadi**
 
-I love building practical applications that combine **clean user experiences, backend logic, data, and AI** to solve real-world problems.
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer+%F0%9F%9A%80;Python+Developer+%F0%9F%90%8D;AI+%26+Generative+AI+Enthusiast+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%8C%90;Data+Science+Enthusiast+%F0%9F%93%8A;Always+Learning.+Always+Building.+%E2%9C%A8" alt="Typing SVG"/>
 
----
+<br>
 
-## 👩‍💻 A Little About Me
+<a href="https://github.com/Raja-Rajeswari-Javvadi">
+<img src="https://img.shields.io/badge/GitHub-Raja--Rajeswari--Javvadi-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-```python
-class RajaRajeswari:
+<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-    def __init__(self):
-        self.name = "Raja Rajeswari Javvadi"
-        self.education = "B.Tech CSE - Data Science"
-        self.cgpa = 8.97
-        self.primary_language = "Python"
-        self.interests = [
-            "Software Development",
-            "Generative AI",
-            "Full Stack Development",
-            "Data Science"
-        ]
-        self.currently_learning = [
-            "DSA",
-            "Generative AI",
-            "React.js",
-            "MERN Stack",
-            "Data Analytics"
-        ]
+<a href="mailto:rajarajeswarijavvadi@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-    def goal(self):
-        return "Build useful software and grow as a Software Engineer 🚀"
-````
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Raja-Rajeswari-Javvadi&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge"/>
+
+</div>
 
 ---
 
-## 🧠 What I Work With
+<div align="center">
+
+## 💫 `TURNING IDEAS INTO WORKING SOFTWARE`
+
+</div>
+
+Hey there! 👋 I'm **Raja Rajeswari Javvadi**, a **B.Tech CSE – Data Science graduate** passionate about building software that combines **AI, data, and modern web technologies**.
+
+I enjoy taking an idea from **💡 concept → 💻 code → 🚀 working application**.
+
+### 🎓 Quick Snapshot
+
+| | |
+|---|---|
+| 🎓 **Education** | B.Tech – CSE (Data Science) |
+| 📊 **CGPA** | 8.97 |
+| 🐍 **Primary Language** | Python |
+| 🤖 **Interests** | AI • Generative AI • Full Stack • Data Science |
+| 🎯 **Current Goal** | Software Engineer |
+| 🌱 **Currently Learning** | DSA • GenAI • React • MERN • Data Analytics |
+
+---
+
+<div align="center">
+
+## 🧠 `MY DEVELOPER TOOLKIT`
+
+</div>
 
 ### 💻 Programming
 
-`Python` `Java` `JavaScript` `SQL` `OOP` `DSA`
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,js"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/DSA-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OOP-7C3AED?style=for-the-badge"/>
+</p>
 
 ### 🤖 AI & Generative AI
 
-`Generative AI` `LLMs` `RAG` `Prompt Engineering` `LangChain`
-`Vector Embeddings` `FAISS` `Machine Learning`
+<p align="center">
+<img src="https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangChain-10B981?style=for-the-badge"/>
+</p>
 
-### 🌐 Frontend
+<p align="center">
+<img src="https://img.shields.io/badge/FAISS-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Vector_Embeddings-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-A855F7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
+</p>
 
-`HTML5` `CSS3` `JavaScript` `React.js`
-`Tailwind CSS` `Bootstrap` `Responsive Web Design`
+### 🌐 Full Stack Development
 
-### ⚙️ Backend
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,nodejs,express"/>
+</p>
 
-`Flask` `Node.js` `Express.js` `REST APIs`
+<p align="center">
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Responsive_Design-8B5CF6?style=for-the-badge"/>
+</p>
 
-### 🗄️ Databases & Data
+### 🗄️ Database • Data • Tools
 
-`MongoDB` `SQL` `Pandas` `NumPy` `Power BI`
-`Data Preprocessing` `ETL`
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman"/>
+</p>
 
-### 🛠️ Tools
-
-`Git` `GitHub` `VS Code` `Postman` `Jupyter Notebook`
+<p align="center">
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+</p>
 
 ---
 
-## 🚀 Things I've Built
+<div align="center">
 
-### 🤖 AI Career Path Recommender
+## 🚀 `THINGS I'VE BUILT`
+
+</div>
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+## 🤖 AI Career Path Recommender
 
 An AI-powered application that analyzes a user's skills and recommends suitable career paths.
 
-**Built with:** Python • Flask • Generative AI • LLMs • Bootstrap
+### ✨ Features
 
-✨ Skill profiling
-✨ Career match scoring
-✨ Personalized 30/60/90-day learning roadmaps
+- 🎯 Skill profiling
+- 📊 Career match scoring
+- 🧠 AI-powered recommendations
+- 🗺️ Personalized 30/60/90-day roadmaps
+
+### 🛠️ Built With
+
+`Python` `Flask` `Generative AI` `LLMs` `Bootstrap`
+
+<br>
+
+<a href="https://github.com/Raja-Rajeswari-Javvadi/Career-Path-Recommender-Using-Skill-Profiling">
+<img src="https://img.shields.io/badge/View_Project-8B5CF6?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 📚 Smart Document QA
+
+A RAG-based question-answering system that allows users to ask questions from their documents.
+
+### ✨ Features
+
+- 📄 Document processing
+- 🔎 Semantic search
+- 🧠 Vector embeddings
+- 💬 Context-aware answers
+
+### 🛠️ Built With
+
+`Python` `RAG` `FAISS` `HuggingFace` `Streamlit`
+
+<br>
+
+<a href="https://github.com/Raja-Rajeswari-Javvadi">
+<img src="https://img.shields.io/badge/View_Project-8B5CF6?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+## 🛒 VIBECART
+
+A responsive e-commerce website focused on a clean and simple shopping experience.
+
+### 🛠️ Built With
+
+`HTML` `CSS` `Bootstrap` `JavaScript`
+
+<br>
+
+<a href="https://github.com/Raja-Rajeswari-Javvadi">
+<img src="https://img.shields.io/badge/View_Project-8B5CF6?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🌐 Personal Portfolio
+
+A personal website showcasing my projects, technical skills, certifications and experience.
+
+### 🚀 Explore
+
+<a href="https://raja-rajeswari-javvadi.github.io/My-Portfolio/">
+<img src="https://img.shields.io/badge/VISIT_PORTFOLIO-8B5CF6?style=for-the-badge"/>
+</a>
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-### 📚 Smart Document QA System
+<div align="center">
 
-A **RAG-based question-answering system** that allows users to ask questions from their documents.
+## 🎯 `CURRENTLY FOCUSING ON`
 
-**Built with:** Python • RAG • Hugging Face Embeddings • FAISS • Streamlit
-
-✨ Document processing
-✨ Vector embeddings
-✨ Semantic search
-✨ Context-aware answers
-
----
-
-### 🛒 VIBECART
-
-A responsive e-commerce website focused on creating a simple and user-friendly shopping experience.
-
-**Built with:** HTML • CSS • Bootstrap • JavaScript
-
----
-
-### 🌐 Personal Portfolio
-
-A personal website showcasing my projects, technical skills, certifications, and experience.
-
-🔗 **[Visit My Portfolio 🚀](https://raja-rajeswari-javvadi.github.io/My-Portfolio/)**
-
----
-
-## 💼 Experience
-
-### 💻 Web Development Intern — SkillDzire
-
-`May 2025`
-
-### 📊 Data Science Intern — Nyera
-
-`June 2025`
-
-### 🌐 Web Development Intern — Oasis Infobyte
-
-`March 2025`
-
-### 📱 Android Developer Intern — AICTE Eduskills
-
-`June 2024`
-
-### 🤖 AI/ML Intern — AICTE Eduskills
-
-`March 2024`
-
-### 🔍 Machine Learning Intern — SkillDzire
-
-`May 2024`
-
----
-
-## 🏆 Certifications
-
-* 🐍 **Python for Data Science** — IBM
-* 🤖 **Introduction to Generative AI** — IBM SkillsBuild
-* 📊 **Data Analytics Job Simulation** — Deloitte
-* 🧠 **AI & ML Virtual Internship** — AICTE
-* 🍃 **MongoDB** — Infosys Springboard
-* 📱 **Android Developer** — AICTE
-
----
-
-## 🎯 Currently Focusing On
+</div>
 
 ```text
-DSA                  ███████████████░░░  Learning
-Python               ██████████████████  Strong
-SQL                  ████████████████░░  Strong
-Generative AI        ███████████████░░░  Building
-Full Stack            ██████████████░░░░  Improving
-Data Analytics       █████████████░░░░░  Practicing
+╔════════════════════════════════════════════════════╗
+║                                                    ║
+║  🧠 DSA                  ███████████████░░░        ║
+║  🐍 Python               ██████████████████       ║
+║  🗄️ SQL                  ████████████████░░       ║
+║  🤖 Generative AI        ███████████████░░░       ║
+║  🌐 Full Stack           ██████████████░░░░       ║
+║  📊 Data Analytics       █████████████░░░░░       ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
+````
+
+<div align="center">
+
+### `LEARN → BUILD → BREAK → DEBUG → IMPROVE → REPEAT 🔁`
+
+</div>
+
+---
+
+<div align="center">
+
+## 💼 `INTERNSHIP EXPERIENCE`
+
+</div>
+
+| 💼 Role                     | 🏢 Organization | 📅 Period  |
+| --------------------------- | --------------- | ---------- |
+| 💻 Web Development Intern   | SkillDzire      | May 2025   |
+| 📊 Data Science Intern      | Nyera           | June 2025  |
+| 🌐 Web Development Intern   | Oasis Infobyte  | March 2025 |
+| 📱 Android Developer Intern | AICTE Eduskills | June 2024  |
+| 🤖 AI/ML Intern             | AICTE Eduskills | March 2024 |
+| 🔍 Machine Learning Intern  | SkillDzire      | May 2024   |
+
+---
+
+<div align="center">
+
+## 🏆 `CERTIFICATIONS`
+
+<br>
+
+<img src="https://img.shields.io/badge/Python_for_Data_Science-IBM-054ADA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative_AI-IBM_SkillsBuild-8B5CF6?style=for-the-badge"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Data_Analytics-Deloitte-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%2FML-AICTE-FF6B00?style=for-the-badge"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/MongoDB-Infosys_Springboard-47A248?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Android_Developer-AICTE-3DDC84?style=for-the-badge"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 `GITHUB STATS`
+
+<br>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Raja-Rajeswari-Javvadi&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15"/>
+
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Raja-Rajeswari-Javvadi&theme=tokyonight&hide_border=true&border_radius=15"/>
+
+<br><br>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raja-Rajeswari-Javvadi&layout=compact&theme=tokyonight&hide_border=true&border_radius=15"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🐍 `MY CONTRIBUTION JOURNEY`
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌐 `LET'S CONNECT`
+
+<br>
+
+<a href="https://raja-rajeswari-javvadi.github.io/My-Portfolio/">
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-VISIT-8B5CF6?style=for-the-badge"/>
+</a>
+
+<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi/">
+<img src="https://img.shields.io/badge/💼_LINKEDIN-CONNECT-0A66C2?style=for-the-badge"/>
+</a>
+
+<a href="mailto:rajarajeswarijavvadi@gmail.com">
+<img src="https://img.shields.io/badge/📧_EMAIL-CONTACT-EA4335?style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/Raja-Rajeswari-Javvadi">
+<img src="https://img.shields.io/badge/💻_GITHUB-EXPLORE-181717?style=for-the-badge"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Code.+Learn.+Build.+Repeat.+%F0%9F%9A%80;Building+my+way+into+the+world+of+Software+Engineering+%F0%9F%92%9C;Thanks+for+visiting+my+profile!+%F0%9F%91%8B" alt="Typing SVG"/>
+
+<br>
+
+⭐ **If you find something interesting, don't forget to star ⭐ the repository!**
+
+<br>
+
+### 💜 Thanks for stopping by!
+
+</div>
 ```
 
-📌 My current goal is to become a **strong Software Engineer** with a solid foundation in **Python, DSA, AI, SQL and Full Stack Development**.
+### 🌟 One small thing before you paste
 
----
+At the **very first line**, replace:
 
-## 🧩 Beyond Code
-
-I believe good software isn't only about writing code.
-
-### 🤝 Teamwork
-
-I enjoy collaborating, sharing ideas, and learning from others.
-
-### 🧠 Problem Solving
-
-I like breaking complicated problems into smaller, manageable pieces.
-
-### 📚 Continuous Learning
-
-Technology changes quickly — so I'm always learning something new.
-
-### 🎯 Growth Mindset
-
-Every bug, failed attempt, and challenging project is another opportunity to improve.
-
----
-
-## 📈 My GitHub Journey
-
-```text
-Learn → Build → Break → Debug → Improve → Repeat 🔁
+```markdown
+<img src="YOUR_GIRL_CODING_GIF_URL" width="420" alt="Girl coding animation"/>
 ```
 
-Every repository here represents something I learned, built, or experimented with.
+**👩‍💻 Girl animation → 👋 Name → ⌨️ Typing animation → 🔗 Social buttons → 🧠 Skills → 🚀 Projects → 🎯 Current focus → 💼 Experience → 🏆 Certifications → 📊 GitHub stats → 🐍 Contribution animation → 🌐 Connect**
 
----
-
-## 🌐 Let's Connect!
-
-📧 **Email:** [rajarajeswarijavvadi@gmail.com](mailto:rajarajeswarijavvadi@gmail.com)
-
-🌐 **Portfolio:** [Click to Visit 🚀](https://rajarajeswarijavvadi.azurewebsites.net/)
-
-💼 **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/raja-rajeswari-javvadi/)
-
-💻 **GitHub:** [Explore My Projects](https://github.com/Raja-Rajeswari-Javvadi)
-
-📄 **Resume:** [View Resume 📎](https://drive.google.com/file/d/1b5DdCOEbdvsTRi_lqeglMydxoreqZuvP/view?usp=sharing)
-
----
-
-## ⚡ Fun Fact
-
-> ☕ Coffee → 💡 Idea → 💻 Code → 🐛 Bugs → 🔧 Debugging → 🚀 Working Project
-
-**That's pretty much my development cycle! 😄**
-
----
-
-### ⭐ If you find something interesting here, feel free to explore my repositories!
-
-**Thanks for stopping by! 👋**
-
-```
-
-### One thing I'd definitely change from your old README
-
-Your old opening says:
-
-> `Frontend Developer | Data Science Enthusiast`
-
-I wouldn't use that anymore. Your current profile is much broader. **AI + Python + Full Stack + Software Engineering** gives recruiters a clearer picture of what you're targeting.
-
-I'd use:
-
-**`🚀 Aspiring Software Engineer | Python Developer | AI & Generative AI | Full Stack Development`**
-
-That also aligns much better with the **AI/Full Stack fresher roles** you've been applying for.
-```
+That's much closer to a **proper developer portfolio landing page** than a standard README.
