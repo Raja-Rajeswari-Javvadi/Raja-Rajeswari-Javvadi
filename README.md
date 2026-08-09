@@ -41,7 +41,7 @@ I’m passionate about crafting sleek UIs, building real-world web apps, and dig
 - 🌱 **Currently Learning:** JavaScript | Tailwind CSS | MERN Stack | Data Science tools  
 - 💬 **Ask me about:** HTML | CSS | Bootstrap | GitHub | Python | C  
 - 📫 **Email me at:** rajarajeswarijavvadi@gmail.com  
-- 🌐 **Portfolio:** [Click to Visit 🚀]([[https://rajarajeswarijavvadi.azurewebsites.net/](https://rajarajeswarijavvadi.azurewebsites.net/)](https://rajarajeswarijavvadi.azurewebsites.net/))  
+- 🌐 **Portfolio:** [Click to Visit 🚀](https://rajarajeswarijavvadi.azurewebsites.net/) 
 - 📄 **Resume:** [View PDF 📎](https://drive.google.com/file/d/1b5DdCOEbdvsTRi_lqeglMydxoreqZuvP/view?usp=sharing)  
 - ⚡ Fun fact: *I turn ☕ into code and projects into reality!*
 
