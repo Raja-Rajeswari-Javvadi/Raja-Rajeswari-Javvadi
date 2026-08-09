@@ -1,131 +1,245 @@
-<h1 align="center">✨ Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" />, I'm Raja Rajeswari Javvadi ✨</h1>
-<h3 align="center">🚀 Frontend Developer | 📊 Data Analytics and AI Enthusiast | 🎓 B.Tech CSE (DS) @ SITE'26</h3>
+````markdown
+# 👋 Hey, I'm Raja Rajeswari Javvadi!
 
-<p align="center">
-  <img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1681562508365/k96z0x3Vj.gif" width="300" alt="coding gif" />
-</p>
+### 🚀 Aspiring Software Engineer | Python Developer | AI & Generative AI | Full Stack Development
+
+> 💡 *I enjoy turning ideas into working software and learning something new with every project I build.*
+
+I'm a **B.Tech CSE – Data Science graduate** passionate about **Software Development, Artificial Intelligence, Generative AI, and Full Stack Development**.
+
+I love building practical applications that combine **clean user experiences, backend logic, data, and AI** to solve real-world problems.
+
+---
+
+## 👩‍💻 A Little About Me
 
 ```python
-#!/usr/bin/python
-# -*- coding: utf-8 -*-
-
-class SoftwareEngineer:
+class RajaRajeswari:
 
     def __init__(self):
         self.name = "Raja Rajeswari Javvadi"
-        self.role = "Frontend Developer | Data Science Enthusiast"
-        self.language_spoken = ["en_IN", "te_IN"]
+        self.education = "B.Tech CSE - Data Science"
+        self.cgpa = 8.97
+        self.primary_language = "Python"
+        self.interests = [
+            "Software Development",
+            "Generative AI",
+            "Full Stack Development",
+            "Data Science"
+        ]
+        self.currently_learning = [
+            "DSA",
+            "Generative AI",
+            "React.js",
+            "MERN Stack",
+            "Data Analytics"
+        ]
 
-    def say_hi(self):
-        print("Thanks for visiting my profile! Hope you find some of my work interesting.")
+    def goal(self):
+        return "Build useful software and grow as a Software Engineer 🚀"
+````
 
-me = SoftwareEngineer()
-me.say_hi()
+---
+
+## 🧠 What I Work With
+
+### 💻 Programming
+
+`Python` `Java` `JavaScript` `SQL` `OOP` `DSA`
+
+### 🤖 AI & Generative AI
+
+`Generative AI` `LLMs` `RAG` `Prompt Engineering` `LangChain`
+`Vector Embeddings` `FAISS` `Machine Learning`
+
+### 🌐 Frontend
+
+`HTML5` `CSS3` `JavaScript` `React.js`
+`Tailwind CSS` `Bootstrap` `Responsive Web Design`
+
+### ⚙️ Backend
+
+`Flask` `Node.js` `Express.js` `REST APIs`
+
+### 🗄️ Databases & Data
+
+`MongoDB` `SQL` `Pandas` `NumPy` `Power BI`
+`Data Preprocessing` `ETL`
+
+### 🛠️ Tools
+
+`Git` `GitHub` `VS Code` `Postman` `Jupyter Notebook`
+
+---
+
+## 🚀 Things I've Built
+
+### 🤖 AI Career Path Recommender
+
+An AI-powered application that analyzes a user's skills and recommends suitable career paths.
+
+**Built with:** Python • Flask • Generative AI • LLMs • Bootstrap
+
+✨ Skill profiling
+✨ Career match scoring
+✨ Personalized 30/60/90-day learning roadmaps
+
+---
+
+### 📚 Smart Document QA System
+
+A **RAG-based question-answering system** that allows users to ask questions from their documents.
+
+**Built with:** Python • RAG • Hugging Face Embeddings • FAISS • Streamlit
+
+✨ Document processing
+✨ Vector embeddings
+✨ Semantic search
+✨ Context-aware answers
+
+---
+
+### 🛒 VIBECART
+
+A responsive e-commerce website focused on creating a simple and user-friendly shopping experience.
+
+**Built with:** HTML • CSS • Bootstrap • JavaScript
+
+---
+
+### 🌐 Personal Portfolio
+
+A personal website showcasing my projects, technical skills, certifications, and experience.
+
+🔗 **[Visit My Portfolio 🚀](https://raja-rajeswari-javvadi.github.io/My-Portfolio/)**
+
+---
+
+## 💼 Experience
+
+### 💻 Web Development Intern — SkillDzire
+
+`May 2025`
+
+### 📊 Data Science Intern — Nyera
+
+`June 2025`
+
+### 🌐 Web Development Intern — Oasis Infobyte
+
+`March 2025`
+
+### 📱 Android Developer Intern — AICTE Eduskills
+
+`June 2024`
+
+### 🤖 AI/ML Intern — AICTE Eduskills
+
+`March 2024`
+
+### 🔍 Machine Learning Intern — SkillDzire
+
+`May 2024`
+
+---
+
+## 🏆 Certifications
+
+* 🐍 **Python for Data Science** — IBM
+* 🤖 **Introduction to Generative AI** — IBM SkillsBuild
+* 📊 **Data Analytics Job Simulation** — Deloitte
+* 🧠 **AI & ML Virtual Internship** — AICTE
+* 🍃 **MongoDB** — Infosys Springboard
+* 📱 **Android Developer** — AICTE
+
+---
+
+## 🎯 Currently Focusing On
+
+```text
+DSA                  ███████████████░░░  Learning
+Python               ██████████████████  Strong
+SQL                  ████████████████░░  Strong
+Generative AI        ███████████████░░░  Building
+Full Stack            ██████████████░░░░  Improving
+Data Analytics       █████████████░░░░░  Practicing
 ```
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=raja-rajeswari-javvadi&label=Profile%20views&color=ff69b4&style=flat-square" alt="Profile views" />
-</p>
+📌 My current goal is to become a **strong Software Engineer** with a solid foundation in **Python, DSA, AI, SQL and Full Stack Development**.
 
 ---
 
-### <p align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2000&pause=1000&color=F70096&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Frontend+Developer+%F0%9F%92%BB;Data+Science+Learner+%F0%9F%93%8A;MERN+Stack+Explorer+%F0%9F%9A%80;Let's+Build+Together+%F0%9F%92%A1" alt="Typing SVG" /></p>
+## 🧩 Beyond Code
+
+I believe good software isn't only about writing code.
+
+### 🤝 Teamwork
+
+I enjoy collaborating, sharing ideas, and learning from others.
+
+### 🧠 Problem Solving
+
+I like breaking complicated problems into smaller, manageable pieces.
+
+### 📚 Continuous Learning
+
+Technology changes quickly — so I'm always learning something new.
+
+### 🎯 Growth Mindset
+
+Every bug, failed attempt, and challenging project is another opportunity to improve.
 
 ---
 
-## 🌟 About Me
+## 📈 My GitHub Journey
 
-Hey there! I'm **Raja Rajeswari Javvadi**, a recent B.Tech graduate specializing in **Data Science** at SITE'26.  
-I’m passionate about crafting sleek UIs, building real-world web apps, and digging deep into data insights.
+```text
+Learn → Build → Break → Debug → Improve → Repeat 🔁
+```
 
-- 🌱 **Currently Learning:** JavaScript | Tailwind CSS | MERN Stack | Data Science tools  
-- 💬 **Ask me about:** HTML | CSS | Bootstrap | GitHub | Python | C  
-- 📫 **Email me at:** rajarajeswarijavvadi@gmail.com  
-- 🌐 **Portfolio:** [Click to Visit 🚀](https://rajarajeswarijavvadi.azurewebsites.net/) 
-- 📄 **Resume:** [View PDF 📎](https://drive.google.com/file/d/1b5DdCOEbdvsTRi_lqeglMydxoreqZuvP/view?usp=sharing)  
-- ⚡ Fun fact: *I turn ☕ into code and projects into reality!*
+Every repository here represents something I learned, built, or experimented with.
 
 ---
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+## 🌐 Let's Connect!
 
-## 🚀 Tech Stack
+📧 **Email:** [rajarajeswarijavvadi@gmail.com](mailto:rajarajeswarijavvadi@gmail.com)
 
-| Languages | Frontend | Database | Tools |
-|----------|----------|----------|-------|
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
-| ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) | ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
-| ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | |  |
+🌐 **Portfolio:** [Click to Visit 🚀](https://rajarajeswarijavvadi.azurewebsites.net/)
 
----
+💼 **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/raja-rajeswari-javvadi/)
 
-## 🧠 Soft Skills
+💻 **GitHub:** [Explore My Projects](https://github.com/Raja-Rajeswari-Javvadi)
 
-- 🤝 Team Collaboration  
-- 🗣️ Communication  
-- 🧩 Adaptability  
-- 📚 Continuous Learning  
-- ⏳ Time Management  
+📄 **Resume:** [View Resume 📎](https://drive.google.com/file/d/1b5DdCOEbdvsTRi_lqeglMydxoreqZuvP/view?usp=sharing)
 
 ---
 
-## ✨ Featured Projects
+## ⚡ Fun Fact
 
-- 🛍️ **VIBECART** – Stylish e-commerce site using Bootstrap  
-- 🍽️ **Restaurant Booking** – Responsive table booking site  
-- 🌐 **Portfolio Website** – Personal site to showcase projects  
+> ☕ Coffee → 💡 Idea → 💻 Code → 🐛 Bugs → 🔧 Debugging → 🚀 Working Project
 
-🔗 Check them all out on my [Portfolio](https://raja-rajeswari-javvadi.github.io/My-Portfolio/)
+**That's pretty much my development cycle! 😄**
 
 ---
 
-## 💼 Internships
+### ⭐ If you find something interesting here, feel free to explore my repositories!
 
-- 💻 **Web Development Intern** – *SkillDzire (May 2025)*  
-- 📊 **Data Science Intern** – *Nyera (June 2025)*
-- 🌐 **Web Development Intern** – *Oasis Infobyte (March 2025)*
-- 📱 **Android Developer Intern** – *AICTE Eduskills (June 2024)*  
-- 🤖 **AI/ML Intern** – *AICTE Eduskills (March 2024)*  
-- 🔍 **Machine Learning Intern** – *SkillDzire (May 2024)*
+**Thanks for stopping by! 👋**
 
----
+```
 
-## 🏅 Certifications
+### One thing I'd definitely change from your old README
 
-- 🟢 **Android Developer** – AICTE  
-- 🟣 **MongoDB** – Infosys Springboard  
-- 🔵 **Python for DS** – IBM  
-- 🟠 **AI/ML Internship** – AICTE  
-- 🔴 **Data Science & Analytics** – HP  
-- ⚪ **Intro to Generative AI** – IBM SkillsBuild  
+Your old opening says:
 
----
+> `Frontend Developer | Data Science Enthusiast`
 
-## 🌐 Connect with Me
+I wouldn't use that anymore. Your current profile is much broader. **AI + Python + Full Stack + Software Engineering** gives recruiters a clearer picture of what you're targeting.
 
-<p align="center">
-  <a href="https://linkedin.com/in/raja rajeswari javvadi" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/raji_javvadi3" target="_blank"><img src="https://img.shields.io/badge/Instagram-ff0066?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.codechef.com/users/rajarajeswari7" target="_blank"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
-  <a href="https://www.hackerrank.com/rajeswari_javva1" target="_blank"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
-  <a href="https://leetcode.com/raja%20rajeswari%20javvadi" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-</p>
+I'd use:
 
----
+**`🚀 Aspiring Software Engineer | Python Developer | AI & Generative AI | Full Stack Development`**
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raja-rajeswari-javvadi&show_icons=true&theme=radical" width="45%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raja-rajeswari-javvadi&layout=compact&theme=radical" width="40%" />
-  <br><br>
-  <img src="https://streak-stats.demolab.com?user=raja-rajeswari-javvadi&theme=radical" alt="GitHub Streak" width="80%" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-  <br>
-  <strong>✨ Thanks for stopping by! Let's connect and grow together. ✨</strong>
-</p>
+That also aligns much better with the **AI/Full Stack fresher roles** you've been applying for.
+```
