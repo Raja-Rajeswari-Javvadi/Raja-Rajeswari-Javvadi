@@ -231,3 +231,48 @@ A personal website showcasing my projects, technical skills, certifications and 
 ║  📊 Data Analytics       █████████████░░░░░       ║
 ║                                                    ║
 ╚════════════════════════════════════════════════════╝
+<div align="center">
+LEARN → BUILD → BREAK → DEBUG → IMPROVE → REPEAT 🔁
+</div>
+<div align="center">
+💼 INTERNSHIP EXPERIENCE
+</div>
+| 💼 Role                     | 🏢 Organization | 📅 Period  |
+| --------------------------- | --------------- | ---------- |
+| 💻 Web Development Intern   | SkillDzire      | May 2025   |
+| 📊 Data Science Intern      | Nyera           | June 2025  |
+| 🌐 Web Development Intern   | Oasis Infobyte  | March 2025 |
+| 📱 Android Developer Intern | AICTE Eduskills | June 2024  |
+| 🤖 AI/ML Intern             | AICTE Eduskills | March 2024 |
+| 🔍 Machine Learning Intern  | SkillDzire      | May 2024   |
+<div align="center">
+🏆 CERTIFICATIONS
+<br> <img src="https://img.shields.io/badge/Python_for_Data_Science-IBM-054ADA?style=for-the-badge"/> <img src="https://img.shields.io/badge/Generative_AI-IBM_SkillsBuild-8B5CF6?style=for-the-badge"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Data_Analytics-Deloitte-000000?style=for-the-badge"/> <img src="https://img.shields.io/badge/AI%2FML-AICTE-FF6B00?style=for-the-badge"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/MongoDB-Infosys_Springboard-47A248?style=for-the-badge"/> <img src="https://img.shields.io/badge/Android_Developer-AICTE-3DDC84?style=for-the-badge"/> </div>
+<div align="center">
+📊 GITHUB STATS
+<br> <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Raja-Rajeswari-Javvadi&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15"/> <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Raja-Rajeswari-Javvadi&theme=tokyonight&hide_border=true&border_radius=15"/>
+
+<br><br>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raja-Rajeswari-Javvadi&layout=compact&theme=tokyonight&hide_border=true&border_radius=15"/> </div>
+<div align="center">
+🐍 MY CONTRIBUTION JOURNEY
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/> </div>
+<div align="center">
+🌐 LET'S CONNECT
+<br> <a href="https://raja-rajeswari-javvadi.github.io/My-Portfolio/"> <img src="https://img.shields.io/badge/🌐_PORTFOLIO-VISIT-8B5CF6?style=for-the-badge"/> </a> <a href="https://www.linkedin.com/in/raja-rajeswari-javvadi/"> <img src="https://img.shields.io/badge/💼_LINKEDIN-CONNECT-0A66C2?style=for-the-badge"/> </a> <a href="mailto:rajarajeswarijavvadi@gmail.com"> <img src="https://img.shields.io/badge/📧_EMAIL-CONTACT-EA4335?style=for-the-badge"/> </a> <a href="https://github.com/Raja-Rajeswari-Javvadi"> <img src="https://img.shields.io/badge/💻_GITHUB-EXPLORE-181717?style=for-the-badge"/> </a> </div>
+<div align="center"> <br> <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Code.+Learn.+Build.+Repeat.+%F0%9F%9A%80;Building+my+way+into+the+world+of+Software+Engineering+%F0%9F%92%9C;Thanks+for+visiting+my+profile!+%F0%9F%91%8B" alt="Typing SVG"/> <br>
+
+⭐ If you find something interesting, don't forget to star ⭐ the repository!
+
+<br>
+💜 Thanks for stopping by!
+</div> ```
