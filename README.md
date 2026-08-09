@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 🌸 GIRL CODING ANIMATION -->
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJjFupbvFmx9Ew0_FAOeCDwbWZvn38-Oo_Ux2CGVLBgA&s=10" width="420" alt="Girl coding animation"/>
+<img src="https://user-images.githubusercontent.com/63107268/235033377-31b23c1d-04b6-42bf-865a-6b6bda4f77ae.gif" width="420" alt="Girl coding animation"/>
 
 <br>
 
