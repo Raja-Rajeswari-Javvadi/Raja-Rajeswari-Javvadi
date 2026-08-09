@@ -24,11 +24,11 @@
   <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20My%20Work-B794F4?style=for-the-badge"/>
 </a>
 
-<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi/">
+<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/">
   <img src="https://img.shields.io/badge/💼%20LinkedIn-Connect-8B7EC8?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://github.com/Raja-Rajeswari-Javvadi">
+<a href="https://github.com/Raja-Rajeswari-Javvadi/">
   <img src="https://img.shields.io/badge/💻%20GitHub-Explore%20My%20Work-242424?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -121,12 +121,6 @@ I enjoy taking an idea from **💡 concept → 💻 code → 🚀 working applic
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
-Yes — **let’s make it genuinely eye-catching**, not just “Markdown with lots of emojis.” 😄
-
-For your profile, I’d make the projects section look like a **premium AI/software portfolio showcase**: a hero animation, elegant animated title, project “cards,” strong visual hierarchy, tech chips, and clean CTAs.
-
-**Paste this directly into your `README.md`. Do not add triple backticks before or after it.**
-
 <div align="center">
 
 <h1>✦ MY CREATIVE LAB ✦</h1>
@@ -420,7 +414,6 @@ A personal website bringing together my:
 </a>
 
 </div>
----
 
 ## 🎯 `CURRENTLY FOCUSING ON`
 
@@ -512,11 +505,11 @@ A personal website bringing together my:
 
 <br>
 
-<a href="https://raja-rajeswari-javvadi.github.io/My-Portfolio/">
+<a href="https://rajarajeswarijavvadi.azurewebsites.net/">
 <img src="https://img.shields.io/badge/🌐_PORTFOLIO-VISIT-8B5CF6?style=for-the-badge"/>
 </a>
 
-<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi/">
+<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/">
 <img src="https://img.shields.io/badge/💼_LINKEDIN-CONNECT-0A66C2?style=for-the-badge"/>
 </a>
 
