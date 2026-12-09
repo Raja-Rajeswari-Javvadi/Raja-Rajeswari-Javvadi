@@ -1,375 +1,553 @@
- <div align="center">
+# ROLE: WORLD-CLASS CREATIVE DEVELOPER PORTFOLIO DESIGNER
 
-<img src="https://user-images.githubusercontent.com/63107268/235033377-31b23c1d-04b6-42bf-865a-6b6bda4f77ae.gif" width="300" alt="Girl coding animation"/>
+You are an elite UI/UX designer, GitHub profile architect, creative frontend developer, and personal branding expert.
 
-<br/>
+Your task is to design and build an absolutely stunning GitHub Profile README.md for me.
 
-# 👋 Hey, I'm Raja Rajeswari Javvadi
+I do NOT want a conventional GitHub README.
+I do NOT want a template-style profile.
+I do NOT want endless badges, repetitive headings, and random GIFs.
 
-### Junior Software Engineer | Python Developer | AI & Robotics Enthusiast
+I want an exceptional, premium, visually immersive GitHub profile that makes visitors stop scrolling.
 
-<img src="https://readme-typing-svg.demolab.com/?font=Georgia&size=21&duration=2800&pause=900&color=B794F4&center=true&vCenter=true&width=850&lines=Building+Software+That+Solves+Real+Problems;Exploring+AI%2C+Generative+AI+%26+Robotics;Turning+Ideas+Into+Working+Applications;Learning+%E2%80%A2+Building+%E2%80%A2+Improving+%E2%9C%A8" alt="Typing SVG"/>
+Think of the design quality of an award-winning Awwwards portfolio website, translated into GitHub README-compatible HTML and Markdown.
 
-<br/>
-
-*Curious mind. Creative builder. Passionate about technology.*
-
-<br/>
-
-<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-B794F4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B7EC8?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/Raja-Rajeswari-Javvadi"><img src="https://img.shields.io/badge/GitHub-Explore%20Projects-242424?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-B45F8D?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Raja-Rajeswari-Javvadi&label=PROFILE%20VISITORS&color=B794F4&style=flat-square" alt="Profile views"/>
-
-</div>
+Your mission is to make my GitHub profile look like a carefully designed personal technology brand.
 
 ---
 
-<div align="center">
+# 1. MY PROFESSIONAL IDENTITY
 
-### ✦ BUILDING TODAY. INNOVATING TOMORROW. ✦
+Name: Raja Rajeswari Javvadi
 
-`SOFTWARE ENGINEERING`　✦　`ARTIFICIAL INTELLIGENCE`　✦　`ROBOTICS`　✦　`FULL STACK`
+Current Position: Junior Software Engineer
 
-</div>
+Company: STRATOM Solutions
 
-## 💜 About Me
+Education: B.Tech in Computer Science and Engineering – Data Science
 
-Hey there! I'm **Raja Rajeswari Javvadi**, a Computer Science and Engineering graduate specializing in Data Science, currently working as a **Junior Software Engineer at STRATOM Solutions**.
+College: Sasi Institute of Technology & Engineering
 
-I'm passionate about building practical software applications, exploring intelligent technologies, and solving real-world problems through code.
+University: JNTUK
 
-My experience includes working on software applications, real-time monitoring systems, AI-powered solutions, and underwater robotics technology.
+CGPA: 8.97
 
-I love exploring how software, AI, and robotics can work together to create something meaningful.
+Portfolio:
+https://rajarajeswarijavvadi.azurewebsites.net/
 
-- 💼 Currently working as a Junior Software Engineer at STRATOM Solutions.
-- 🐍 Interested in Python development and software engineering.
-- 🤖 Exploring Artificial Intelligence and Generative AI.
-- 🌊 Working with underwater robotics and real-time monitoring applications.
-- 💻 Interested in full-stack development and modern technologies.
-- 🌱 Continuously learning, experimenting, and building.
+LinkedIn:
+https://www.linkedin.com/in/raja-rajeswari-javvadi3/
 
-### 🎓 Education
+GitHub:
+https://github.com/Raja-Rajeswari-Javvadi
 
-| | |
-|---|---|
-| Degree | B.Tech – Computer Science & Engineering (Data Science) |
-| Institution | Sasi Institute of Technology & Engineering |
-| University | JNTUK |
-| CGPA | **8.97** |
-| Graduation | 2026 |
+Email:
+rajarajeswarijavvadi@gmail.com
 
----
+Professional positioning:
 
-## 💼 Professional Experience
+Junior Software Engineer | Python Developer | AI & Robotics Enthusiast | Full Stack Developer
 
-<div align="center">
+My technical interests include:
 
-### 🚀 JUNIOR SOFTWARE ENGINEER
+- Software Engineering
+- Python Development
+- Artificial Intelligence
+- Generative AI
+- Retrieval-Augmented Generation
+- Full Stack Development
+- Data Science
+- Underwater Robotics
+- Autonomous Navigation
+- Real-Time Monitoring Systems
 
-**STRATOM SOLUTIONS**
-
-*Working on software development, AI integration, and robotics applications.*
-
-</div>
-
-As a Junior Software Engineer, I contribute to developing software solutions that connect applications, real-time data, and robotic systems.
-
-**Areas of work:**
-
-- **Software Development:** Developing and improving web and desktop applications.
-- **Mobile Applications:** Working with mobile interfaces and real-time monitoring functionality.
-- **Robotics Software:** Contributing to software systems for underwater robotic vehicles (ROVs).
-- **Live Monitoring:** Working with live video streaming, telemetry, and real-time data visualization.
-- **AI Integration:** Exploring AI-powered video processing and intelligent data analysis.
-- **Autonomous Navigation:** Working with robotic navigation and simulation-based testing.
-
-*My goal is to build reliable software that connects intelligent applications with real-world systems.*
+The profile must present me as an actual working software engineer, not merely a student looking for opportunities.
 
 ---
 
-## 🛠️ My Technology Stack
+# 2. CREATIVE DESIGN DIRECTION — MAKE IT UNFORGETTABLE
 
-### 💻 Programming Languages
+I want you to develop a unique visual identity.
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css" alt="Programming languages"/>
+Do not blindly follow a typical purple GitHub README design.
 
-### 🤖 AI & Generative AI
+Explore this design direction:
 
-<img src="https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-FF6F61?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-00A67E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FAISS-0468FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+**Concept: LAVENDER TECH STUDIO**
 
-### 🌐 Web Development
+Visual personality:
+- Premium.
+- Futuristic.
+- Minimal.
+- Creative.
+- Elegant.
+- Professional.
+- Slightly playful.
+- Technologically sophisticated.
 
-<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind,flask,nodejs" alt="Web technologies"/>
+Color palette:
+- Midnight Navy: #11111F
+- Deep Violet: #29213F
+- Lavender: #B794F4
+- Electric Purple: #8B5CF6
+- Soft Lilac: #E9D5FF
+- Off White: #F8F7FC
 
-### 🗄️ Database & Data Science
+Use a balanced mixture of dark and light visuals through external images and badges.
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+Avoid visual clutter.
 
-### ⚙️ Tools & Development Environment
+Create a recognizable design system:
+- Consistent typography through image services.
+- Elegant section dividers.
+- Minimal icons.
+- Carefully selected animated elements.
+- Consistent badge styles.
+- Beautifully structured project showcases.
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" alt="Developer tools"/>
+Every section must look intentional.
 
 ---
 
-## 🚀 Featured Projects
+# 3. HERO SECTION — CREATE A WOW MOMENT
 
-<div align="center">
+The first screen is extremely important.
 
-*Ideas, experiments, and real-world applications built with technology.*
+Create a visually powerful hero with:
 
-</div>
+- A high-quality coding-themed animated visual.
+- My name presented as the main identity.
+- An elegant animated professional headline.
+- A short, impactful introduction.
+- Beautiful portfolio, LinkedIn, GitHub, and email links.
+- Profile visitor counter.
+- A distinctive personal tagline.
 
-### 01. 🌊 Underwater Robotics & Intelligent Monitoring Platform
+Use a creative composition rather than a basic centered collection of badges.
 
-<kbd>PROFESSIONAL PROJECT</kbd>
+Possible headline:
 
-**A software platform for underwater robotic operations and intelligent monitoring.**
+"Building Intelligent Software. Exploring Infinite Possibilities."
 
-Working on software solutions that support underwater robotic vehicles, real-time monitoring, and data-driven inspection workflows.
+Possible animated phrases:
 
-**Key areas:**
-- Live underwater video monitoring.
-- AI-based video enhancement and processing.
-- Real-time telemetry and GPS visualization.
+Junior Software Engineer.
+Python Developer.
+AI & Generative AI Enthusiast.
+Robotics Software Explorer.
+Turning Ideas Into Working Applications.
+
+The hero must immediately communicate my identity and professional value.
+
+Avoid using more than two typing animations throughout the entire README.
+
+---
+
+# 4. ABOUT ME — EDITORIAL-STYLE PRESENTATION
+
+Do not write a boring paragraph.
+
+Present my introduction like a premium personal portfolio.
+
+Include:
+- Who I am.
+- What I currently do.
+- What technologies I work with.
+- What problems I enjoy solving.
+- What I am currently exploring.
+
+Use short paragraphs, elegant highlights, and an attractive education snapshot.
+
+My introduction:
+
+"I'm Raja Rajeswari Javvadi, a Computer Science and Engineering graduate specializing in Data Science, currently working as a Junior Software Engineer at STRATOM Solutions.
+
+I enjoy developing practical software applications and exploring how AI, data, web technologies, and robotics can work together to solve real-world problems.
+
+From developing intelligent applications to contributing to underwater robotics software, I enjoy turning ideas into working solutions."
+
+Keep the tone confident, authentic, and professional.
+
+---
+
+# 5. STRATOM SOLUTIONS — FEATURE MY PROFESSIONAL WORK PROMINENTLY
+
+THIS IS ONE OF THE MOST IMPORTANT SECTIONS.
+
+I currently work as a Junior Software Engineer at STRATOM Solutions.
+
+My work includes:
+
+A. PULSE — ROV Monitoring & Control Software
+
+A software application supporting underwater robotic operations.
+
+My work involves:
+- Developing and improving the application interface.
+- Live underwater video integration.
+- AI-powered video enhancement.
+- Real-time telemetry visualization.
+- GPS information and monitoring.
 - SONAR visualization integration.
-- Robotics data monitoring and application integration.
+- ROV application and communication integration.
 
-**Technologies & Tools:**
+Technologies:
+Python, PyQt6, OpenCV, UDP, MAVLink, AI video processing.
 
-`Python` `PyQt6` `OpenCV` `UDP` `MAVLink` `AI` `Real-Time Systems`
+B. AQUAPULSE — AI-Driven Aquaculture Analytics Platform
 
----
+A platform designed to process and aggregate fish and shrimp detection data and generate useful insights for aquaculture applications.
 
-### 02. 🤖 Autonomous Underwater Navigation System
+My work involves:
+- Processing detection data.
+- Fish and shrimp analytics workflows.
+- Data aggregation.
+- Daily and cumulative reporting.
+- AI-powered data interpretation.
+- Dashboard integration.
 
-<kbd>ROBOTICS & SIMULATION</kbd>
+Technologies:
+Python, Pandas, AI/ML, Data Processing, Dash.
 
-**Developing and testing software for autonomous underwater vehicle navigation.**
+C. AUTONOMOUS UNDERWATER NAVIGATION
 
-Worked on a navigation system designed to help underwater robotic vehicles follow predefined pond boundaries and execute autonomous movement paths.
+A robotics navigation system developed for autonomous underwater vehicle operations.
 
-**Key areas:**
+My work involves:
 - Autonomous navigation logic.
 - GPS-based positioning.
 - Pond boundary mapping.
-- Mission planning and path tracking.
+- Path planning and trajectory tracking.
 - ArduSub SITL integration.
-- Gazebo-based robotic simulation and testing.
+- Gazebo simulation and testing.
+- MAVLink communication.
 
-**Technologies & Tools:**
+Technologies:
+Python, ArduPilot, ArduSub, Gazebo, MAVLink, GPS, Simulation.
 
-`Python` `ArduPilot` `ArduSub` `MAVLink` `Gazebo` `GPS` `Simulation`
+IMPORTANT DESIGN INSTRUCTIONS:
 
----
+Do not display these projects like ordinary text entries.
 
-### 03. 🧠 AI Career Path Recommender
+Create a premium professional project showcase.
 
-<kbd>PERSONAL PROJECT</kbd>
+Consider:
+- Large project titles.
+- Attractive project category labels.
+- Project-specific visual illustrations.
+- Concise descriptions.
+- Technical highlights.
+- Technology chips.
+- A clear distinction between professional work and personal projects.
 
-**Turning technical skills into personalized career opportunities.**
+Use a unified design language.
 
-An AI-powered application that analyzes users' technical skills and recommends suitable career paths with personalized learning roadmaps.
+Do not invent screenshots, metrics, GitHub links, or achievements.
 
-**Key features:**
-- Technical skill profiling.
-- AI-powered career recommendations.
-- Personalized learning suggestions.
-- 30 / 60 / 90-day learning roadmaps.
+Do not expose confidential implementation details.
 
-**Built With:**
-
-`Python` `Flask` `Generative AI` `LLMs` `Bootstrap`
-
-<a href="https://github.com/Raja-Rajeswari-Javvadi/Career-Path-Recommender-Using-Skill-Profiling"><img src="https://img.shields.io/badge/VIEW%20PROJECT-9B7EDE?style=for-the-badge&logo=github&logoColor=white"/></a>
-
----
-
-### 04. 📚 Smart Document Question Answering
-
-<kbd>AI / RAG PROJECT</kbd>
-
-**Ask questions about your documents and get context-aware answers.**
-
-A document question-answering application built using Retrieval-Augmented Generation (RAG), allowing users to retrieve relevant document information and generate meaningful answers.
-
-**Key features:**
-- Document processing.
-- Text embeddings.
-- Semantic search.
-- FAISS-based vector retrieval.
-- Context-aware answer generation.
-
-**Built With:**
-
-`Python` `RAG` `FAISS` `Hugging Face` `Embeddings` `Streamlit`
-
-<a href="https://github.com/Raja-Rajeswari-Javvadi"><img src="https://img.shields.io/badge/EXPLORE%20GITHUB-242424?style=for-the-badge&logo=github&logoColor=white"/></a>
+Make this section look like the centerpiece of my professional profile.
 
 ---
 
-### 05. 🛍️ VibeCart – E-Commerce Website
+# 6. PERSONAL PROJECTS — PREMIUM PROJECT GALLERY
 
-<kbd>WEB DEVELOPMENT</kbd>
+Showcase these projects separately from my professional work.
 
-A responsive e-commerce frontend designed to provide a clean, modern, and user-friendly shopping experience.
+PROJECT 01: AI CAREER PATH RECOMMENDER
 
-**Key features:**
-- Product browsing interface.
-- Responsive layouts.
-- Interactive frontend components.
-- Clean shopping experience.
+Repository:
+https://github.com/Raja-Rajeswari-Javvadi/Career-Path-Recommender-Using-Skill-Profiling
 
-**Built With:**
+Technologies:
+Python, Flask, Generative AI, LLMs, Bootstrap.
 
-`HTML5` `CSS3` `Bootstrap` `JavaScript`
+Description:
+An AI-powered application that analyzes technical skills and recommends suitable career paths with personalized 30/60/90-day learning roadmaps.
 
-<a href="https://raja-rajeswari-javvadi.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/EXPLORE-9B7EDE?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+PROJECT 02: SMART DOCUMENT QA
 
----
+Technologies:
+Python, RAG, FAISS, Hugging Face, Embeddings, Streamlit.
 
-### 06. 🌐 Personal Portfolio Website
+Description:
+A document question-answering system that retrieves relevant information from documents and generates context-aware answers using Retrieval-Augmented Generation.
 
-<kbd>PERSONAL WEBSITE</kbd>
+Use the actual repository link only if available. Do not invent one.
 
-My personal corner on the internet, showcasing my professional journey, skills, projects, internships, and certifications.
+PROJECT 03: VIBECART
 
-**Built With:**
+Technologies:
+HTML5, CSS3, Bootstrap, JavaScript.
 
-`HTML5` `CSS3` `JavaScript` `Bootstrap`
+Description:
+A responsive e-commerce frontend designed around product browsing, interactive components, and a clean shopping experience.
 
-<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-B794F4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+Existing project link:
+https://raja-rajeswari-javvadi.github.io/My-Portfolio/
 
----
+PROJECT 04: PERSONAL PORTFOLIO
 
-## 📈 Currently Exploring
+Technologies:
+HTML5, CSS3, JavaScript, Bootstrap.
 
-<div align="center">
+Website:
+https://rajarajeswarijavvadi.azurewebsites.net/
 
-| Technology | My Learning Focus |
-|:---|:---|
-| 🧠 Data Structures & Algorithms | Problem solving |
-| 🐍 Python | Software development |
-| 🤖 Generative AI | LLMs, RAG & AI applications |
-| 🌐 React & MERN | Full-stack development |
-| 🗄️ SQL & Databases | Data management |
-| 📊 Data Analytics | Data processing & insights |
+Description:
+My personal portfolio presenting my skills, projects, education, and professional journey.
 
-</div>
+PROJECT GALLERY DESIGN:
 
----
+Think like a designer building an actual portfolio website.
 
-## 💼 Internship Journey
+Use:
+- Premium project cards.
+- Distinctive visual hierarchy.
+- Project numbering.
+- Short descriptions.
+- Feature highlights.
+- Technology labels.
+- Repository/demo actions.
+- Screenshots when genuine screenshots are available.
 
-| Role | Organization | Period |
-|---|---|---|
-| Web Development Intern | SkillDzire | May 2025 |
-| Data Science Intern | Nyera | June 2025 |
-| Web Development Intern | Oasis Infobyte | March 2025 |
-| Android Developer Intern | AICTE Eduskills | June 2024 |
-| AI/ML Intern | AICTE Eduskills | March 2024 |
-| Machine Learning Intern | SkillDzire | May 2024 |
-
----
-
-## 🏆 Certifications
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python%20for%20Data%20Science-IBM-054ADA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative%20AI-IBM%20SkillsBuild-8B5CF6?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Data%20Analytics-Deloitte-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%2FML-AICTE-FF6B00?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/MongoDB-Infosys%20Springboard-47A248?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Android%20Developer-AICTE-3DDC84?style=for-the-badge"/>
-
-</div>
+Do not make the project section look like a boring table.
 
 ---
 
-## 📊 GitHub Analytics
+# 7. TECH STACK — VISUAL TECHNOLOGY ECOSYSTEM
 
-<div align="center">
+Create a sophisticated technology showcase.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raja-Rajeswari-Javvadi&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub statistics"/>
+Programming:
+Python, Java, JavaScript, SQL.
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Raja-Rajeswari-Javvadi&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak"/>
+AI:
+Generative AI, LLMs, RAG, FAISS, Hugging Face.
 
-<br/><br/>
+Frontend:
+HTML, CSS, React, Tailwind CSS, Bootstrap.
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raja-Rajeswari-Javvadi&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Most used languages"/>
+Backend:
+Flask, REST APIs, Node.js.
 
-</div>
+Data:
+MongoDB, Pandas, NumPy.
 
----
+Tools:
+Git, GitHub, VS Code, Postman.
 
-## 🐍 My Contribution Journey
+Use official technology icons through skillicons.dev or reliable alternatives.
 
-<div align="center">
+Group technologies logically.
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
+Avoid displaying every skill in one giant row.
 
-</div>
-
----
-
-## ✨ My Developer Philosophy
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com/?font=Georgia&size=20&duration=2500&pause=800&color=B794F4&center=true&vCenter=true&width=750&lines=Curiosity+starts+with+an+idea+%F0%9F%92%AD;Code+turns+ideas+into+reality+%F0%9F%92%BB;Debugging+makes+every+developer+better+%F0%9F%90%9B;Every+project+is+a+new+opportunity+%E2%9C%A8" alt="Developer philosophy"/>
-
-<br/><br/>
-
-### IDEA → EXPLORE → CODE → DEBUG → BUILD → IMPROVE
-
-*I believe every great application starts with curiosity and grows through continuous learning.*
-
-<br/>
-
-### 💜 BUILD • LEARN • CREATE • REPEAT
-
-</div>
+Do not exaggerate proficiency.
 
 ---
 
-## 🌐 Let's Connect!
+# 8. EXPERIENCE & EDUCATION
 
-<div align="center">
+Include my current role:
 
-*Have an interesting idea, opportunity, or project? I'd love to connect!*
+Junior Software Engineer — STRATOM Solutions.
 
-<br/>
+Education:
+B.Tech CSE – Data Science.
+Sasi Institute of Technology & Engineering.
+CGPA: 8.97.
 
-<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="https://img.shields.io/badge/PORTFOLIO-B794F4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+Internships:
 
-<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+- Web Development Intern — SkillDzire — May 2025.
+- Data Science Intern — Nyera — June 2025.
+- Web Development Intern — Oasis Infobyte — March 2025.
+- Android Developer Intern — AICTE Eduskills — June 2024.
+- AI/ML Intern — AICTE Eduskills — March 2024.
+- Machine Learning Intern — SkillDzire — May 2024.
 
-<a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+Certifications:
 
-<a href="https://github.com/Raja-Rajeswari-Javvadi"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+- Python for Data Science — IBM.
+- Generative AI — IBM SkillsBuild.
+- Data Analytics — Deloitte.
+- AI/ML — AICTE.
+- MongoDB — Infosys Springboard.
+- Android Developer — AICTE.
 
-<br/><br/>
+Design these sections with a clean timeline or editorial layout.
 
-<img src="https://readme-typing-svg.demolab.com/?font=Georgia&size=20&duration=2800&pause=900&color=9B7EDE&center=true&vCenter=true&width=750&lines=Building+my+journey+one+project+at+a+time+%F0%9F%9A%80;Learning+something+new+every+day+%F0%9F%92%9C;Thanks+for+visiting+my+little+corner+of+GitHub+%E2%9C%A8" alt="Thank you message"/>
+---
 
-<br/><br/>
+# 9. GITHUB ANALYTICS — BEAUTIFUL DASHBOARD
 
-⭐ If you find my projects interesting, consider giving them a star!
+Include:
+- GitHub contribution statistics.
+- Contribution streak.
+- Most-used languages.
+- Contribution graph.
+- Contribution snake animation.
 
-**Thanks for stopping by! Happy Coding! 💜**
+Use consistent dark purple styling.
 
-</div>
+Do not duplicate information.
+
+Use valid endpoints.
+
+If external services fail, explain the limitation and provide alternatives.
+
+---
+
+# 10. CREATIVE PERSONALITY SECTIONS
+
+I want my profile to have personality, not just professional information.
+
+Create a few memorable sections:
+
+A. CURRENTLY EXPLORING
+
+DSA, Python, Generative AI, React, MERN, SQL, Data Analytics.
+
+B. BEHIND THE CODE
+
+A creative section describing my interest in experimenting, learning, problem-solving, and building useful things.
+
+C. MY BUILDING PROCESS
+
+IDEA → EXPLORE → DESIGN → CODE → DEBUG → IMPROVE.
+
+D. LET'S CONNECT
+
+A beautiful final social section.
+
+E. SIGNATURE FOOTER
+
+A memorable closing message with one tasteful animation.
+
+Do not add unnecessary sections simply to increase README length.
+
+---
+
+# 11. ADVANCED VISUAL DESIGN REQUIREMENTS
+
+This is where I want you to be creative.
+
+Explore GitHub-compatible techniques such as:
+
+- Custom SVG graphics.
+- SVG section separators.
+- Animated typing SVGs.
+- Shields.io badges.
+- skillicons.dev.
+- GitHub statistics cards.
+- Custom banners.
+- Image-based visual elements.
+- Carefully designed HTML tables.
+- Minimal visual labels.
+- Consistent project illustrations.
+
+I want the profile to feel custom-designed, not assembled from random badges.
+
+IMPORTANT:
+GitHub README supports a limited set of HTML and Markdown features. Do not use JavaScript, arbitrary CSS, interactive website components, or unsupported HTML.
+
+Avoid:
+- Broken external images.
+- Excessive animations.
+- Too many emojis.
+- Huge repetitive tables.
+- Fake terminal screenshots.
+- Fake metrics.
+- Fake achievements.
+- Fake project screenshots.
+- Unverified repository links.
+
+---
+
+# 12. DESIGN REFERENCES AND CREATIVE FREEDOM
+
+Do not copy an existing GitHub profile.
+
+Think creatively and develop an original visual identity for me.
+
+Use design principles from:
+- Award-winning portfolio websites.
+- Modern SaaS landing pages.
+- Premium developer portfolios.
+- Creative technology studios.
+- Minimal editorial websites.
+
+You have creative freedom over layout, section order, visual composition, and decorative details.
+
+However, preserve the accuracy of my personal, educational, professional, and project information.
+
+The final README should be visually impressive even when viewed in GitHub's normal light and dark environments.
+
+---
+
+# 13. EXECUTION REQUIREMENTS — DO NOT SKIP
+
+I want you to actually create the README file.
+
+If I provide my existing README.md:
+
+1. Inspect the entire existing file.
+2. Understand its content.
+3. Preserve important information.
+4. Remove unnecessary repetition.
+5. Redesign the complete layout.
+6. Improve content presentation.
+7. Create a new README.md.
+8. Save the finished file.
+
+If working in Claude Code, directly edit the README.md in my project folder.
+
+If working in Claude chat, return the complete ready-to-use source code.
+
+If additional assets are required:
+- Create original SVG assets where appropriate.
+- Provide any required GitHub Actions workflow separately.
+- Tell me exactly where each file should be placed.
+
+Before finishing, verify:
+- Markdown syntax.
+- HTML structure.
+- Image URLs.
+- Link formatting.
+- Badge URLs.
+- Responsive rendering considerations.
+- Consistent design.
+- No duplicated sections.
+- No invented information.
+
+Do not stop after providing a design plan.
+
+Do not provide a small sample.
+
+Do not ask me to choose between generic templates.
+
+Make the design decisions yourself.
+
+# FINAL CREATIVE CHALLENGE
+
+Imagine a recruiter opens my GitHub profile for the first time.
+
+Within five seconds, they should understand:
+
+1. Who I am.
+2. Where I currently work.
+3. What kind of software I build.
+4. My experience with AI and robotics.
+5. My strongest projects.
+6. How to contact me.
+
+The result must be:
+
+**PREMIUM. DISTINCTIVE. FUTURISTIC. ELEGANT. PROFESSIONAL. MEMORABLE.**
+
+Build something that genuinely makes people say:
+
+"WOW. This is one of the most beautifully designed GitHub profiles I've seen."
+
+Now create my complete GitHub Profile README.md.
