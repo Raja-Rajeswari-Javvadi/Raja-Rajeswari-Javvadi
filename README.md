@@ -1,553 +1,336 @@
-# ROLE: WORLD-CLASS CREATIVE DEVELOPER PORTFOLIO DESIGNER
+<div align="center">
 
-You are an elite UI/UX designer, GitHub profile architect, creative frontend developer, and personal branding expert.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=11111F,29213F,8B5CF6&height=240&section=header&text=Raja%20Rajeswari%20Javvadi&fontSize=44&fontColor=F8F7FC&fontAlignY=38&desc=Junior%20Software%20Engineer%20%C2%B7%20STRATOM%20Solutions&descSize=18&descColor=E9D5FF&descAlignY=58&animation=fadeIn" width="100%" alt="Raja Rajeswari Javvadi banner" />
 
-Your task is to design and build an absolutely stunning GitHub Profile README.md for me.
+<a href="https://github.com/Raja-Rajeswari-Javvadi">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=B794F4&center=true&vCenter=true&width=720&height=50&lines=Building+Intelligent+Software.;Exploring+Infinite+Possibilities.;Python+Developer+%C2%B7+AI+%26+Robotics+Explorer" alt="Animated tagline" />
+</a>
 
-I do NOT want a conventional GitHub README.
-I do NOT want a template-style profile.
-I do NOT want endless badges, repetitive headings, and random GIFs.
+<br/>
 
-I want an exceptional, premium, visually immersive GitHub profile that makes visitors stop scrolling.
+**Junior Software Engineer** &nbsp;·&nbsp; **Python Developer** &nbsp;·&nbsp; **AI & Robotics Enthusiast** &nbsp;·&nbsp; **Full Stack Developer**
 
-Think of the design quality of an award-winning Awwwards portfolio website, translated into GitHub README-compatible HTML and Markdown.
+<br/>
 
-Your mission is to make my GitHub profile look like a carefully designed personal technology brand.
+<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="https://img.shields.io/badge/LinkedIn-29213F?style=for-the-badge&logo=linkedin&logoColor=B794F4" alt="LinkedIn" /></a>
+<a href="https://github.com/Raja-Rajeswari-Javvadi"><img src="https://img.shields.io/badge/GitHub-11111F?style=for-the-badge&logo=github&logoColor=B794F4" alt="GitHub" /></a>
+<a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="https://img.shields.io/badge/Email-B794F4?style=for-the-badge&logo=gmail&logoColor=11111F" alt="Email" /></a>
 
----
+<br/><br/>
 
-# 1. MY PROFESSIONAL IDENTITY
+<img src="https://komarev.com/ghpvc/?username=Raja-Rajeswari-Javvadi&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile views" />
 
-Name: Raja Rajeswari Javvadi
+</div>
 
-Current Position: Junior Software Engineer
+<br/>
 
-Company: STRATOM Solutions
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11111F,8B5CF6,11111F&height=2" width="100%" alt="" />
 
-Education: B.Tech in Computer Science and Engineering – Data Science
+## ✦ About
 
-College: Sasi Institute of Technology & Engineering
+<table>
+<tr>
+<td width="62%" valign="top">
 
-University: JNTUK
+I'm a **Computer Science and Engineering graduate** (Data Science), currently working as a **Junior Software Engineer at STRATOM Solutions**.
 
-CGPA: 8.97
+I enjoy building practical software and exploring how **AI, data, web technologies and robotics** can work together to solve real-world problems.
 
-Portfolio:
-https://rajarajeswarijavvadi.azurewebsites.net/
+From intelligent applications to **underwater robotics software**, I like turning ideas into working solutions.
 
-LinkedIn:
-https://www.linkedin.com/in/raja-rajeswari-javvadi3/
+**What I'm exploring right now:** DSA · Python · Generative AI · React · MERN · SQL · Data Analytics
 
-GitHub:
-https://github.com/Raja-Rajeswari-Javvadi
+</td>
+<td width="38%" valign="top">
 
-Email:
-rajarajeswarijavvadi@gmail.com
+**🎓 Education snapshot**
 
-Professional positioning:
+B.Tech — CSE (Data Science)
+Sasi Institute of Technology & Engineering
+JNTUK
 
-Junior Software Engineer | Python Developer | AI & Robotics Enthusiast | Full Stack Developer
+<img src="https://img.shields.io/badge/CGPA-8.97-8B5CF6?style=flat-square&labelColor=29213F" alt="CGPA 8.97" />
 
-My technical interests include:
+**💼 Currently**
 
-- Software Engineering
-- Python Development
-- Artificial Intelligence
-- Generative AI
-- Retrieval-Augmented Generation
-- Full Stack Development
-- Data Science
-- Underwater Robotics
-- Autonomous Navigation
-- Real-Time Monitoring Systems
+Junior Software Engineer
+STRATOM Solutions
 
-The profile must present me as an actual working software engineer, not merely a student looking for opportunities.
+</td>
+</tr>
+</table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11111F,8B5CF6,11111F&height=2" width="100%" alt="" />
 
-# 2. CREATIVE DESIGN DIRECTION — MAKE IT UNFORGETTABLE
+## ✦ Professional Work · STRATOM Solutions
 
-I want you to develop a unique visual identity.
+> Real products, real systems — underwater robotics and AI analytics. Details are kept high-level on purpose.
 
-Do not blindly follow a typical purple GitHub README design.
+<table>
+<tr>
+<td width="100%">
 
-Explore this design direction:
-
-**Concept: LAVENDER TECH STUDIO**
-
-Visual personality:
-- Premium.
-- Futuristic.
-- Minimal.
-- Creative.
-- Elegant.
-- Professional.
-- Slightly playful.
-- Technologically sophisticated.
-
-Color palette:
-- Midnight Navy: #11111F
-- Deep Violet: #29213F
-- Lavender: #B794F4
-- Electric Purple: #8B5CF6
-- Soft Lilac: #E9D5FF
-- Off White: #F8F7FC
-
-Use a balanced mixture of dark and light visuals through external images and badges.
-
-Avoid visual clutter.
-
-Create a recognizable design system:
-- Consistent typography through image services.
-- Elegant section dividers.
-- Minimal icons.
-- Carefully selected animated elements.
-- Consistent badge styles.
-- Beautifully structured project showcases.
-
-Every section must look intentional.
-
----
-
-# 3. HERO SECTION — CREATE A WOW MOMENT
-
-The first screen is extremely important.
-
-Create a visually powerful hero with:
-
-- A high-quality coding-themed animated visual.
-- My name presented as the main identity.
-- An elegant animated professional headline.
-- A short, impactful introduction.
-- Beautiful portfolio, LinkedIn, GitHub, and email links.
-- Profile visitor counter.
-- A distinctive personal tagline.
-
-Use a creative composition rather than a basic centered collection of badges.
-
-Possible headline:
-
-"Building Intelligent Software. Exploring Infinite Possibilities."
-
-Possible animated phrases:
-
-Junior Software Engineer.
-Python Developer.
-AI & Generative AI Enthusiast.
-Robotics Software Explorer.
-Turning Ideas Into Working Applications.
-
-The hero must immediately communicate my identity and professional value.
-
-Avoid using more than two typing animations throughout the entire README.
-
----
-
-# 4. ABOUT ME — EDITORIAL-STYLE PRESENTATION
-
-Do not write a boring paragraph.
-
-Present my introduction like a premium personal portfolio.
-
-Include:
-- Who I am.
-- What I currently do.
-- What technologies I work with.
-- What problems I enjoy solving.
-- What I am currently exploring.
-
-Use short paragraphs, elegant highlights, and an attractive education snapshot.
-
-My introduction:
-
-"I'm Raja Rajeswari Javvadi, a Computer Science and Engineering graduate specializing in Data Science, currently working as a Junior Software Engineer at STRATOM Solutions.
-
-I enjoy developing practical software applications and exploring how AI, data, web technologies, and robotics can work together to solve real-world problems.
-
-From developing intelligent applications to contributing to underwater robotics software, I enjoy turning ideas into working solutions."
-
-Keep the tone confident, authentic, and professional.
-
----
-
-# 5. STRATOM SOLUTIONS — FEATURE MY PROFESSIONAL WORK PROMINENTLY
-
-THIS IS ONE OF THE MOST IMPORTANT SECTIONS.
-
-I currently work as a Junior Software Engineer at STRATOM Solutions.
-
-My work includes:
-
-A. PULSE — ROV Monitoring & Control Software
+### `01` &nbsp; PULSE
+<img src="https://img.shields.io/badge/ROV_MONITORING_%26_CONTROL-8B5CF6?style=flat-square" alt="category" />
 
 A software application supporting underwater robotic operations.
 
-My work involves:
-- Developing and improving the application interface.
-- Live underwater video integration.
-- AI-powered video enhancement.
-- Real-time telemetry visualization.
-- GPS information and monitoring.
-- SONAR visualization integration.
-- ROV application and communication integration.
+- Application interface development and improvement
+- Live underwater video integration with AI-powered enhancement
+- Real-time telemetry visualization
+- GPS information, monitoring and SONAR visualization integration
+- ROV application and communication integration
+
+<img src="https://img.shields.io/badge/Python-29213F?style=flat-square&logo=python&logoColor=B794F4" alt="Python" />
+<img src="https://img.shields.io/badge/PyQt6-29213F?style=flat-square&logo=qt&logoColor=B794F4" alt="PyQt6" />
+<img src="https://img.shields.io/badge/OpenCV-29213F?style=flat-square&logo=opencv&logoColor=B794F4" alt="OpenCV" />
+<img src="https://img.shields.io/badge/UDP-29213F?style=flat-square" alt="UDP" />
+<img src="https://img.shields.io/badge/MAVLink-29213F?style=flat-square" alt="MAVLink" />
+<img src="https://img.shields.io/badge/AI_Video_Processing-29213F?style=flat-square" alt="AI video processing" />
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+### `02` &nbsp; AQUAPULSE
+<img src="https://img.shields.io/badge/AI--DRIVEN_AQUACULTURE_ANALYTICS-8B5CF6?style=flat-square" alt="category" />
+
+A platform that processes and aggregates fish and shrimp detection data into useful insights for aquaculture.
+
+- Detection data processing and analytics workflows
+- Data aggregation with daily and cumulative reporting
+- AI-powered data interpretation
+- Dashboard integration
 
-Technologies:
-Python, PyQt6, OpenCV, UDP, MAVLink, AI video processing.
+<img src="https://img.shields.io/badge/Python-29213F?style=flat-square&logo=python&logoColor=B794F4" alt="Python" />
+<img src="https://img.shields.io/badge/Pandas-29213F?style=flat-square&logo=pandas&logoColor=B794F4" alt="Pandas" />
+<img src="https://img.shields.io/badge/Dash-29213F?style=flat-square&logo=plotly&logoColor=B794F4" alt="Dash" />
+<img src="https://img.shields.io/badge/AI%2FML-29213F?style=flat-square" alt="AI/ML" />
+<img src="https://img.shields.io/badge/Data_Processing-29213F?style=flat-square" alt="Data processing" />
 
-B. AQUAPULSE — AI-Driven Aquaculture Analytics Platform
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+### `03` &nbsp; AUTONOMOUS UNDERWATER NAVIGATION
+<img src="https://img.shields.io/badge/ROBOTICS_NAVIGATION_SYSTEM-8B5CF6?style=flat-square" alt="category" />
+
+A navigation system for autonomous underwater vehicle operations.
+
+- Autonomous navigation logic and GPS-based positioning
+- Pond boundary mapping
+- Path planning and trajectory tracking
+- ArduSub SITL integration with Gazebo simulation and testing
+- MAVLink communication
+
+<img src="https://img.shields.io/badge/Python-29213F?style=flat-square&logo=python&logoColor=B794F4" alt="Python" />
+<img src="https://img.shields.io/badge/ArduPilot-29213F?style=flat-square" alt="ArduPilot" />
+<img src="https://img.shields.io/badge/ArduSub-29213F?style=flat-square" alt="ArduSub" />
+<img src="https://img.shields.io/badge/Gazebo-29213F?style=flat-square" alt="Gazebo" />
+<img src="https://img.shields.io/badge/MAVLink-29213F?style=flat-square" alt="MAVLink" />
+<img src="https://img.shields.io/badge/GPS-29213F?style=flat-square" alt="GPS" />
+<img src="https://img.shields.io/badge/Simulation-29213F?style=flat-square" alt="Simulation" />
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11111F,8B5CF6,11111F&height=2" width="100%" alt="" />
+
+## ✦ Personal Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### `01` &nbsp; AI Career Path Recommender
+Analyzes technical skills and recommends suitable career paths with personalized **30/60/90-day learning roadmaps**.
+
+<img src="https://img.shields.io/badge/Python-29213F?style=flat-square&logo=python&logoColor=B794F4" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-29213F?style=flat-square&logo=flask&logoColor=B794F4" alt="Flask" />
+<img src="https://img.shields.io/badge/Generative_AI-29213F?style=flat-square" alt="Generative AI" />
+<img src="https://img.shields.io/badge/LLMs-29213F?style=flat-square" alt="LLMs" />
+<img src="https://img.shields.io/badge/Bootstrap-29213F?style=flat-square&logo=bootstrap&logoColor=B794F4" alt="Bootstrap" />
+
+[**View repository →**](https://github.com/Raja-Rajeswari-Javvadi/Career-Path-Recommender-Using-Skill-Profiling)
+
+</td>
+<td width="50%" valign="top">
+
+### `02` &nbsp; Smart Document QA
+A document question-answering system that retrieves relevant passages and generates context-aware answers using **Retrieval-Augmented Generation**.
+
+<img src="https://img.shields.io/badge/Python-29213F?style=flat-square&logo=python&logoColor=B794F4" alt="Python" />
+<img src="https://img.shields.io/badge/RAG-29213F?style=flat-square" alt="RAG" />
+<img src="https://img.shields.io/badge/FAISS-29213F?style=flat-square" alt="FAISS" />
+<img src="https://img.shields.io/badge/Hugging_Face-29213F?style=flat-square&logo=huggingface&logoColor=B794F4" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/Streamlit-29213F?style=flat-square&logo=streamlit&logoColor=B794F4" alt="Streamlit" />
+
+<!-- TODO: add the repository link here once it is public -->
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### `03` &nbsp; VibeCart
+A responsive e-commerce frontend built around product browsing, interactive components and a clean shopping experience.
+
+<img src="https://img.shields.io/badge/HTML5-29213F?style=flat-square&logo=html5&logoColor=B794F4" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-29213F?style=flat-square&logo=css3&logoColor=B794F4" alt="CSS3" />
+<img src="https://img.shields.io/badge/Bootstrap-29213F?style=flat-square&logo=bootstrap&logoColor=B794F4" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/JavaScript-29213F?style=flat-square&logo=javascript&logoColor=B794F4" alt="JavaScript" />
+
+[**Live project →**](https://raja-rajeswari-javvadi.github.io/My-Portfolio/)
+
+</td>
+<td width="50%" valign="top">
+
+### `04` &nbsp; Personal Portfolio
+My portfolio presenting my skills, projects, education and professional journey.
+
+<img src="https://img.shields.io/badge/HTML5-29213F?style=flat-square&logo=html5&logoColor=B794F4" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-29213F?style=flat-square&logo=css3&logoColor=B794F4" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-29213F?style=flat-square&logo=javascript&logoColor=B794F4" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Bootstrap-29213F?style=flat-square&logo=bootstrap&logoColor=B794F4" alt="Bootstrap" />
+
+[**Visit website →**](https://rajarajeswarijavvadi.azurewebsites.net/)
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11111F,8B5CF6,11111F&height=2" width="100%" alt="" />
+
+## ✦ Tech Ecosystem
+
+<table>
+<tr>
+<td width="18%"><b>Programming</b></td>
+<td><img src="https://skillicons.dev/icons?i=py,java,js,mysql&theme=dark" alt="Python, Java, JavaScript, SQL" /></td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark" alt="HTML, CSS, React, Tailwind, Bootstrap" /></td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=flask,nodejs&theme=dark" alt="Flask, Node.js" />&nbsp;<img src="https://img.shields.io/badge/REST_APIs-29213F?style=for-the-badge" alt="REST APIs" /></td>
+</tr>
+<tr>
+<td><b>AI</b></td>
+<td>
+<img src="https://img.shields.io/badge/Generative_AI-29213F?style=for-the-badge" alt="Generative AI" />
+<img src="https://img.shields.io/badge/LLMs-29213F?style=for-the-badge" alt="LLMs" />
+<img src="https://img.shields.io/badge/RAG-29213F?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/FAISS-29213F?style=for-the-badge" alt="FAISS" />
+<img src="https://img.shields.io/badge/Hugging_Face-29213F?style=for-the-badge&logo=huggingface&logoColor=B794F4" alt="Hugging Face" />
+</td>
+</tr>
+<tr>
+<td><b>Data</b></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb,pandas,numpy&theme=dark" alt="MongoDB, Pandas, NumPy" /></td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Git, GitHub, VS Code, Postman" /></td>
+</tr>
+</table>
 
-A platform designed to process and aggregate fish and shrimp detection data and generate useful insights for aquaculture applications.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11111F,8B5CF6,11111F&height=2" width="100%" alt="" />
 
-My work involves:
-- Processing detection data.
-- Fish and shrimp analytics workflows.
-- Data aggregation.
-- Daily and cumulative reporting.
-- AI-powered data interpretation.
-- Dashboard integration.
+## ✦ Experience & Education
 
-Technologies:
-Python, Pandas, AI/ML, Data Processing, Dash.
+**Current role**
 
-C. AUTONOMOUS UNDERWATER NAVIGATION
+> **Junior Software Engineer** — STRATOM Solutions
 
-A robotics navigation system developed for autonomous underwater vehicle operations.
+**Education**
 
-My work involves:
-- Autonomous navigation logic.
-- GPS-based positioning.
-- Pond boundary mapping.
-- Path planning and trajectory tracking.
-- ArduSub SITL integration.
-- Gazebo simulation and testing.
-- MAVLink communication.
+> **B.Tech, CSE (Data Science)** — Sasi Institute of Technology & Engineering, JNTUK · CGPA **8.97**
 
-Technologies:
-Python, ArduPilot, ArduSub, Gazebo, MAVLink, GPS, Simulation.
+**Internships**
 
-IMPORTANT DESIGN INSTRUCTIONS:
+| When | Role | Organization |
+|:--|:--|:--|
+| May 2025 | Web Development Intern | SkillDzire |
+| Jun 2025 | Data Science Intern | Nyera |
+| Mar 2025 | Web Development Intern | Oasis Infobyte |
+| Jun 2024 | Android Developer Intern | AICTE Eduskills |
+| May 2024 | Machine Learning Intern | SkillDzire |
+| Mar 2024 | AI/ML Intern | AICTE Eduskills |
 
-Do not display these projects like ordinary text entries.
+**Certifications**
 
-Create a premium professional project showcase.
+<img src="https://img.shields.io/badge/Python_for_Data_Science-IBM-8B5CF6?style=flat-square&labelColor=29213F" alt="Python for Data Science, IBM" />
+<img src="https://img.shields.io/badge/Generative_AI-IBM_SkillsBuild-8B5CF6?style=flat-square&labelColor=29213F" alt="Generative AI, IBM SkillsBuild" />
+<img src="https://img.shields.io/badge/Data_Analytics-Deloitte-8B5CF6?style=flat-square&labelColor=29213F" alt="Data Analytics, Deloitte" />
+<img src="https://img.shields.io/badge/AI%2FML-AICTE-8B5CF6?style=flat-square&labelColor=29213F" alt="AI/ML, AICTE" />
+<img src="https://img.shields.io/badge/MongoDB-Infosys_Springboard-8B5CF6?style=flat-square&labelColor=29213F" alt="MongoDB, Infosys Springboard" />
+<img src="https://img.shields.io/badge/Android_Developer-AICTE-8B5CF6?style=flat-square&labelColor=29213F" alt="Android Developer, AICTE" />
 
-Consider:
-- Large project titles.
-- Attractive project category labels.
-- Project-specific visual illustrations.
-- Concise descriptions.
-- Technical highlights.
-- Technology chips.
-- A clear distinction between professional work and personal projects.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11111F,8B5CF6,11111F&height=2" width="100%" alt="" />
 
-Use a unified design language.
+## ✦ Behind the Code
 
-Do not invent screenshots, metrics, GitHub links, or achievements.
+I like experimenting, breaking things on purpose, and fixing them better. I learn fastest by building: a small idea, a lot of curiosity, and a stubborn streak for debugging usually end up as something useful.
 
-Do not expose confidential implementation details.
+<div align="center">
 
-Make this section look like the centerpiece of my professional profile.
+<img src="https://img.shields.io/badge/IDEA-29213F?style=for-the-badge" alt="Idea" />
+→
+<img src="https://img.shields.io/badge/EXPLORE-29213F?style=for-the-badge" alt="Explore" />
+→
+<img src="https://img.shields.io/badge/DESIGN-29213F?style=for-the-badge" alt="Design" />
+→
+<img src="https://img.shields.io/badge/CODE-8B5CF6?style=for-the-badge" alt="Code" />
+→
+<img src="https://img.shields.io/badge/DEBUG-29213F?style=for-the-badge" alt="Debug" />
+→
+<img src="https://img.shields.io/badge/IMPROVE-B794F4?style=for-the-badge&labelColor=B794F4&color=B794F4" alt="Improve" />
 
----
+</div>
 
-# 6. PERSONAL PROJECTS — PREMIUM PROJECT GALLERY
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11111F,8B5CF6,11111F&height=2" width="100%" alt="" />
 
-Showcase these projects separately from my professional work.
+## ✦ GitHub Analytics
 
-PROJECT 01: AI CAREER PATH RECOMMENDER
+<div align="center">
 
-Repository:
-https://github.com/Raja-Rajeswari-Javvadi/Career-Path-Recommender-Using-Skill-Profiling
+<img src="https://github-readme-stats.vercel.app/api?username=Raja-Rajeswari-Javvadi&show_icons=true&hide_border=true&bg_color=11111F&title_color=B794F4&icon_color=8B5CF6&text_color=E9D5FF&ring_color=8B5CF6" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raja-Rajeswari-Javvadi&layout=compact&hide_border=true&bg_color=11111F&title_color=B794F4&text_color=E9D5FF" height="165" alt="Most used languages" />
 
-Technologies:
-Python, Flask, Generative AI, LLMs, Bootstrap.
+<img src="https://streak-stats.demolab.com?user=Raja-Rajeswari-Javvadi&hide_border=true&background=11111F&ring=8B5CF6&fire=B794F4&currStreakLabel=B794F4&sideLabels=E9D5FF&currStreakNum=F8F7FC&sideNums=F8F7FC&dates=B794F4" alt="Contribution streak" />
 
-Description:
-An AI-powered application that analyzes technical skills and recommends suitable career paths with personalized 30/60/90-day learning roadmaps.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Raja-Rajeswari-Javvadi&bg_color=11111F&color=B794F4&line=8B5CF6&point=E9D5FF&area=true&hide_border=true" width="100%" alt="Contribution graph" />
 
-PROJECT 02: SMART DOCUMENT QA
+<img src="https://raw.githubusercontent.com/Raja-Rajeswari-Javvadi/Raja-Rajeswari-Javvadi/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 
-Technologies:
-Python, RAG, FAISS, Hugging Face, Embeddings, Streamlit.
+</div>
 
-Description:
-A document question-answering system that retrieves relevant information from documents and generates context-aware answers using Retrieval-Augmented Generation.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11111F,8B5CF6,11111F&height=2" width="100%" alt="" />
 
-Use the actual repository link only if available. Do not invent one.
+## ✦ Let's Connect
 
-PROJECT 03: VIBECART
+I'm open to conversations about software engineering, AI, robotics and building useful things.
 
-Technologies:
-HTML5, CSS3, Bootstrap, JavaScript.
+<div align="center">
 
-Description:
-A responsive e-commerce frontend designed around product browsing, interactive components, and a clean shopping experience.
+<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="https://img.shields.io/badge/LinkedIn-29213F?style=for-the-badge&logo=linkedin&logoColor=B794F4" alt="LinkedIn" /></a>
+<a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="https://img.shields.io/badge/Email-B794F4?style=for-the-badge&logo=gmail&logoColor=11111F" alt="Email" /></a>
 
-Existing project link:
-https://raja-rajeswari-javvadi.github.io/My-Portfolio/
+</div>
 
-PROJECT 04: PERSONAL PORTFOLIO
+<br/>
 
-Technologies:
-HTML5, CSS3, JavaScript, Bootstrap.
+<div align="center">
 
-Website:
-https://rajarajeswarijavvadi.azurewebsites.net/
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=2000&color=B794F4&center=true&vCenter=true&width=620&height=30&lines=Thanks+for+stopping+by.+Let's+build+something+great." alt="Closing message" />
 
-Description:
-My personal portfolio presenting my skills, projects, education, and professional journey.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=8B5CF6,29213F,11111F&height=110&section=footer" width="100%" alt="" />
 
-PROJECT GALLERY DESIGN:
-
-Think like a designer building an actual portfolio website.
-
-Use:
-- Premium project cards.
-- Distinctive visual hierarchy.
-- Project numbering.
-- Short descriptions.
-- Feature highlights.
-- Technology labels.
-- Repository/demo actions.
-- Screenshots when genuine screenshots are available.
-
-Do not make the project section look like a boring table.
-
----
-
-# 7. TECH STACK — VISUAL TECHNOLOGY ECOSYSTEM
-
-Create a sophisticated technology showcase.
-
-Programming:
-Python, Java, JavaScript, SQL.
-
-AI:
-Generative AI, LLMs, RAG, FAISS, Hugging Face.
-
-Frontend:
-HTML, CSS, React, Tailwind CSS, Bootstrap.
-
-Backend:
-Flask, REST APIs, Node.js.
-
-Data:
-MongoDB, Pandas, NumPy.
-
-Tools:
-Git, GitHub, VS Code, Postman.
-
-Use official technology icons through skillicons.dev or reliable alternatives.
-
-Group technologies logically.
-
-Avoid displaying every skill in one giant row.
-
-Do not exaggerate proficiency.
-
----
-
-# 8. EXPERIENCE & EDUCATION
-
-Include my current role:
-
-Junior Software Engineer — STRATOM Solutions.
-
-Education:
-B.Tech CSE – Data Science.
-Sasi Institute of Technology & Engineering.
-CGPA: 8.97.
-
-Internships:
-
-- Web Development Intern — SkillDzire — May 2025.
-- Data Science Intern — Nyera — June 2025.
-- Web Development Intern — Oasis Infobyte — March 2025.
-- Android Developer Intern — AICTE Eduskills — June 2024.
-- AI/ML Intern — AICTE Eduskills — March 2024.
-- Machine Learning Intern — SkillDzire — May 2024.
-
-Certifications:
-
-- Python for Data Science — IBM.
-- Generative AI — IBM SkillsBuild.
-- Data Analytics — Deloitte.
-- AI/ML — AICTE.
-- MongoDB — Infosys Springboard.
-- Android Developer — AICTE.
-
-Design these sections with a clean timeline or editorial layout.
-
----
-
-# 9. GITHUB ANALYTICS — BEAUTIFUL DASHBOARD
-
-Include:
-- GitHub contribution statistics.
-- Contribution streak.
-- Most-used languages.
-- Contribution graph.
-- Contribution snake animation.
-
-Use consistent dark purple styling.
-
-Do not duplicate information.
-
-Use valid endpoints.
-
-If external services fail, explain the limitation and provide alternatives.
-
----
-
-# 10. CREATIVE PERSONALITY SECTIONS
-
-I want my profile to have personality, not just professional information.
-
-Create a few memorable sections:
-
-A. CURRENTLY EXPLORING
-
-DSA, Python, Generative AI, React, MERN, SQL, Data Analytics.
-
-B. BEHIND THE CODE
-
-A creative section describing my interest in experimenting, learning, problem-solving, and building useful things.
-
-C. MY BUILDING PROCESS
-
-IDEA → EXPLORE → DESIGN → CODE → DEBUG → IMPROVE.
-
-D. LET'S CONNECT
-
-A beautiful final social section.
-
-E. SIGNATURE FOOTER
-
-A memorable closing message with one tasteful animation.
-
-Do not add unnecessary sections simply to increase README length.
-
----
-
-# 11. ADVANCED VISUAL DESIGN REQUIREMENTS
-
-This is where I want you to be creative.
-
-Explore GitHub-compatible techniques such as:
-
-- Custom SVG graphics.
-- SVG section separators.
-- Animated typing SVGs.
-- Shields.io badges.
-- skillicons.dev.
-- GitHub statistics cards.
-- Custom banners.
-- Image-based visual elements.
-- Carefully designed HTML tables.
-- Minimal visual labels.
-- Consistent project illustrations.
-
-I want the profile to feel custom-designed, not assembled from random badges.
-
-IMPORTANT:
-GitHub README supports a limited set of HTML and Markdown features. Do not use JavaScript, arbitrary CSS, interactive website components, or unsupported HTML.
-
-Avoid:
-- Broken external images.
-- Excessive animations.
-- Too many emojis.
-- Huge repetitive tables.
-- Fake terminal screenshots.
-- Fake metrics.
-- Fake achievements.
-- Fake project screenshots.
-- Unverified repository links.
-
----
-
-# 12. DESIGN REFERENCES AND CREATIVE FREEDOM
-
-Do not copy an existing GitHub profile.
-
-Think creatively and develop an original visual identity for me.
-
-Use design principles from:
-- Award-winning portfolio websites.
-- Modern SaaS landing pages.
-- Premium developer portfolios.
-- Creative technology studios.
-- Minimal editorial websites.
-
-You have creative freedom over layout, section order, visual composition, and decorative details.
-
-However, preserve the accuracy of my personal, educational, professional, and project information.
-
-The final README should be visually impressive even when viewed in GitHub's normal light and dark environments.
-
----
-
-# 13. EXECUTION REQUIREMENTS — DO NOT SKIP
-
-I want you to actually create the README file.
-
-If I provide my existing README.md:
-
-1. Inspect the entire existing file.
-2. Understand its content.
-3. Preserve important information.
-4. Remove unnecessary repetition.
-5. Redesign the complete layout.
-6. Improve content presentation.
-7. Create a new README.md.
-8. Save the finished file.
-
-If working in Claude Code, directly edit the README.md in my project folder.
-
-If working in Claude chat, return the complete ready-to-use source code.
-
-If additional assets are required:
-- Create original SVG assets where appropriate.
-- Provide any required GitHub Actions workflow separately.
-- Tell me exactly where each file should be placed.
-
-Before finishing, verify:
-- Markdown syntax.
-- HTML structure.
-- Image URLs.
-- Link formatting.
-- Badge URLs.
-- Responsive rendering considerations.
-- Consistent design.
-- No duplicated sections.
-- No invented information.
-
-Do not stop after providing a design plan.
-
-Do not provide a small sample.
-
-Do not ask me to choose between generic templates.
-
-Make the design decisions yourself.
-
-# FINAL CREATIVE CHALLENGE
-
-Imagine a recruiter opens my GitHub profile for the first time.
-
-Within five seconds, they should understand:
-
-1. Who I am.
-2. Where I currently work.
-3. What kind of software I build.
-4. My experience with AI and robotics.
-5. My strongest projects.
-6. How to contact me.
-
-The result must be:
-
-**PREMIUM. DISTINCTIVE. FUTURISTIC. ELEGANT. PROFESSIONAL. MEMORABLE.**
-
-Build something that genuinely makes people say:
-
-"WOW. This is one of the most beautifully designed GitHub profiles I've seen."
-
-Now create my complete GitHub Profile README.md.
+</div>
