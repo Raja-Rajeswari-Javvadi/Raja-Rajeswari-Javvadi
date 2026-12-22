@@ -1,11 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="150" viewBox="0 0 1100 150">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1100" y2="150"><stop stop-color="#18242C"/><stop offset="1" stop-color="#29231F"/></linearGradient></defs>
-<rect width="1100" height="150" rx="16" fill="url(#bg)"/>
-<circle cx="1010" cy="5" r="115" fill="none" stroke="#F5B86B" stroke-opacity=".2"/>
-<circle cx="1010" cy="5" r="78" fill="none" stroke="#F5B86B" stroke-opacity=".14"/>
-<rect x="30" y="31" width="4" height="82" rx="2" fill="#F5B86B"/>
-<text x="55" y="55" font-family="Arial" font-size="11" font-weight="700" letter-spacing="2.5" fill="#F5B86B">OPEN TO IDEAS / COLLABORATION</text>
-<text x="55" y="91" font-family="Arial" font-size="27" font-weight="700" fill="#F7F4EE">Let's build something meaningful.</text>
-<text x="56" y="119" font-family="Arial" font-size="13" fill="#B9C2C7">Software engineering · Applied AI · Robotics</text>
-<path d="M900 75h105m-9 -9 9 9 -9 9" stroke="#F5B86B" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Let's build something meaningful">
+<title>Let's build something meaningful</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111A2A"/><stop offset="1" stop-color="#0B101A"/></linearGradient></defs>
+<rect width="1000" height="240" rx="14" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="999" height="239" rx="14" fill="none" stroke="#263348"/><circle cx="900" cy="120" r="35" fill="none" stroke="#82B4DA" stroke-opacity=".16"/><circle cx="900" cy="120" r="70" fill="none" stroke="#82B4DA" stroke-opacity=".16"/><circle cx="900" cy="120" r="110" fill="none" stroke="#82B4DA" stroke-opacity=".16"/><circle cx="900" cy="120" r="10" fill="none" stroke="#E9B567" stroke-opacity="0">
+<animate attributeName="r" values="10;110" dur="6s" repeatCount="indefinite"/>
+<animate attributeName="stroke-opacity" values=".55;0" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="120" r="5" fill="#E9B567"/><text x="48" y="66" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#E9B567" letter-spacing="5" font-weight="600">CONTACT</text><text x="46" y="135" font-family="Georgia, 'Times New Roman', serif" font-size="48" fill="#F4F0E8" >Let's build something</text><text x="46" y="192" font-family="Georgia, 'Times New Roman', serif" font-size="48" fill="#F4F0E8" font-style="italic">meaningful.</text>
 </svg>

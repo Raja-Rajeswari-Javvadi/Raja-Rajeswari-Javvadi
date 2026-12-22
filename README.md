@@ -1,309 +1,169 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile-hero-mobile.svg">
+  <img src="./assets/profile-hero.svg" width="100%" alt="Raja Rajeswari Javvadi. Software engineer working across software systems, applied AI and robotics.">
+</picture>
 
-<img src="assets/profile-hero.svg" alt="Raja Rajeswari Javvadi — Software Engineer" width="100%">
+<p align="center">
+  <a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="https://img.shields.io/badge/PORTFOLIO-E9B567?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="https://img.shields.io/badge/LINKEDIN-111A2A?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111A2A?style=for-the-badge&amp;logo=gmail&amp;logoColor=E9B567" alt="Email"></a>
+</p>
 
 <br>
 
-<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="assets/button-portfolio.svg" width="31%" alt="Portfolio — Explore my work"></a>
-<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="assets/button-linkedin.svg" width="31%" alt="LinkedIn — Let's connect"></a>
-<a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="assets/button-email.svg" width="31%" alt="Email — Drop me a message"></a>
+<img src="./assets/section-01.svg" width="100%" alt="About">
 
-<br><br>
+I'm a **Junior Software Engineer at STRATOM Solutions** with a B.Tech in Computer Science and Engineering, specializing in Data Science.
 
-<img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-202B34?style=for-the-badge&labelColor=202B34&color=F5B86B" alt="Software Engineering">
-<img src="https://img.shields.io/badge/APPLIED_AI-202B34?style=for-the-badge&labelColor=202B34&color=82C6D9" alt="Applied AI">
-<img src="https://img.shields.io/badge/ROBOTICS-202B34?style=for-the-badge&labelColor=202B34&color=D99A78" alt="Robotics">
+My work spans three areas: **practical software development**, **applied AI** and **robotics**. That includes desktop applications for underwater operations, analytics for aquaculture and retrieval-based AI applications.
 
-</div>
-
----
-
-<div align="center">
-<img src="assets/section-01.svg" width="100%" alt="01 About — Profile and direction">
-</div>
-
-<div align="center">
-<img src="assets/about-card.svg" width="49%" alt="Profile: software with real-world impact">
-<img src="assets/focus-card.svg" width="49%" alt="Current exploration: Python, GenAI, RAG, full-stack and robotics">
-</div>
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### A little more about me
-
-I'm a Computer Science and Engineering graduate specializing in Data Science, currently working as a **Junior Software Engineer at STRATOM Solutions**.
-
-My work sits at the intersection of software, intelligent systems and robotics. I enjoy building applications that connect data to real-world operations — from ROV monitoring interfaces to AI-powered analytics.
-
-I learn by building, stay curious about unfamiliar technologies, and enjoy turning complex problems into practical software.
-
-</td>
-<td width="42%" valign="top">
-
-### Quick facts
-
-<img src="https://img.shields.io/badge/EDUCATION-B.Tech_CSE--Data_Science-202B34?style=flat-square&labelColor=34434D&color=F5B86B" alt="Education">
 <br>
-<img src="https://img.shields.io/badge/CGPA-8.97-202B34?style=flat-square&labelColor=34434D&color=82C6D9" alt="CGPA 8.97">
+
+<img src="./assets/section-02.svg" width="100%" alt="Current focus">
+
+| Focus | What it covers |
+| :--- | :--- |
+| **Generative AI** | LLMs, retrieval-augmented generation and AI-powered applications |
+| **Software engineering** | Python development and full-stack web applications |
+| **Robotics** | Autonomous systems and underwater robotics |
+
 <br>
-<img src="https://img.shields.io/badge/LOCATION-India-202B34?style=flat-square&labelColor=34434D&color=D99A78" alt="Location India">
 
-</td>
-</tr>
-</table>
+<img src="./assets/section-03.svg" width="100%" alt="Featured projects">
 
-<div align="center">
-<img src="assets/signal-flow.gif" width="100%" alt="Animated connected signal nodes">
-</div>
+<img src="./assets/project-1.svg" width="100%" alt="PULSE, an ROV monitoring and control platform">
 
-<div align="center">
-<img src="assets/section-02.svg" width="100%" alt="02 Selected work — Systems and applications">
-<p><em>A selection of systems and applications I've contributed to or built.</em></p>
-</div>
+A Python desktop application developed for underwater robotic operations.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/project-1.svg" width="100%" alt="PULSE project">
-**PULSE · ROV monitoring & control**
-
-A desktop application supporting underwater robotic operations.
-
-- ROV interface and control workflows
-- Live underwater video integration
-- AI-powered video enhancement
+- ROV monitoring and control interface
+- Live underwater video with AI-based enhancement
 - Telemetry and GPS visualization
 - SONAR and vehicle communication integration
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
-<img src="https://img.shields.io/badge/MAVLink-34434D?style=flat-square">
-<img src="https://img.shields.io/badge/UDP-34434D?style=flat-square">
-</td>
-<td width="50%" valign="top">
-<img src="assets/project-2.svg" width="100%" alt="AQUAPULSE project">
-**AQUAPULSE · Aquaculture analytics**
-
-An analytics platform that processes fish and shrimp detection data and turns it into operational insights.
-
-- Detection-data processing
-- Fish and shrimp analytics workflows
-- Data aggregation and reporting
-- Daily and cumulative reports
-- AI-assisted interpretation and dashboards
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
-<img src="https://img.shields.io/badge/Dash-008DE4?style=flat-square&logo=plotly&logoColor=white">
-<img src="https://img.shields.io/badge/AI%2FML-34434D?style=flat-square">
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/project-3.svg" width="100%" alt="Autonomous underwater navigation project">
-**Autonomous underwater navigation**
-
-Navigation software for autonomous underwater vehicle operations.
-
-- GPS-based positioning and pond boundary mapping
-- Path planning and trajectory tracking
-- ArduSub SITL integration
-- Gazebo simulation and testing
-- MAVLink communication
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/ArduPilot-34434D?style=flat-square">
-<img src="https://img.shields.io/badge/Gazebo-34434D?style=flat-square">
-<img src="https://img.shields.io/badge/MAVLink-34434D?style=flat-square">
-</td>
-<td width="50%" valign="top">
-<img src="assets/project-4.svg" width="100%" alt="AI Career Path Recommender project">
-**AI Career Path Recommender**
-
-Analyzes technical skills and recommends relevant career paths with personalized 30/60/90-day learning roadmaps.
-
-- Skill-profile analysis
-- Career-path recommendations
-- Learning roadmap generation
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white">
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
-<img src="https://img.shields.io/badge/Generative_AI-34434D?style=flat-square">
-
-[<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-202B34?style=for-the-badge&logo=github&logoColor=white" alt="Explore repository">](https://github.com/Raja-Rajeswari-Javvadi/Career-Path-Recommender-Using-Skill-Profiling)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Smart Document QA**
-
-A document question-answering project designed to retrieve relevant information and generate context-aware answers.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/RAG-34434D?style=flat-square">
-<img src="https://img.shields.io/badge/FAISS-34434D?style=flat-square">
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
-
-*Repository link will be added when published.*
-
-</td>
-<td width="50%" valign="top">
-
-**VibeCart · E-commerce frontend**
-
-A responsive e-commerce frontend focused on product browsing, interactive components and a straightforward shopping experience.
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-
-[<img src="https://img.shields.io/badge/VIEW_PROJECT-202B34?style=for-the-badge&logo=github&logoColor=white" alt="View project">](https://raja-rajeswari-javvadi.github.io/My-Portfolio/)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<img src="assets/section-03.svg" width="100%" alt="03 Technology stack — Tools and engineering">
-</div>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 01 / Languages & data
-
-<img src="https://skillicons.dev/icons?i=python,java,js,mysql,mongodb&theme=dark" width="100%" alt="Languages and databases">
-
-`PYTHON` `JAVA` `JAVASCRIPT`
-
-`SQL` `PANDAS` `NUMPY`
-
-`MONGODB` `MYSQL`
-
-</td>
-<td width="33%" valign="top">
-
-### 02 / Application development
-
-<img src="https://skillicons.dev/icons?i=react,flask,nodejs,html,css,bootstrap&theme=dark" width="100%" alt="Application development technologies">
-
-`PYQT6` `REACT` `FLASK`
-
-`NODE.JS` `HTML` `CSS`
-
-`BOOTSTRAP` `REST APIs`
-
-</td>
-<td width="34%" valign="top">
-
-### 03 / AI & engineering
-
-<img src="https://skillicons.dev/icons?i=opencv,git,github,vscode,postman&theme=dark" width="100%" alt="AI and engineering tools">
-
-`GENERATIVE AI` `LLMs`
-
-`RAG` `FAISS` `HUGGING FACE`
-
-`OPENCV` `GAZEBO` `ARDUSUB`
-
-`GIT` `GITHUB` `POSTMAN`
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<img src="assets/section-04.svg" width="100%" alt="04 Experience and education — Journey and learning">
-<img src="assets/experience-card.svg" width="100%" alt="Current role and education details">
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### PROFESSIONAL EXPERIENCE
-
-**Junior Software Engineer**  
-STRATOM Solutions
-
-<sub>Underwater robotics · Desktop software · Aquaculture analytics</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### EDUCATION
-
-**B.Tech — Computer Science & Engineering**
-
-Specialization: Data Science
-
-Sasi Institute of Technology & Engineering · JNTUK
-
-**CGPA · 8.97**
-
-</td>
-</tr>
-</table>
-
-### Internship journey
-
-| PERIOD | ROLE | ORGANIZATION |
-|:--|:--|:--|
-| `JUN 2025` | Data Science Intern | Nyera |
-| `MAY 2025` | Web Development Intern | SkillDzire |
-| `MAR 2025` | Web Development Intern | Oasis Infobyte |
-| `JUN 2024` | Android Developer Intern | AICTE EduSkills |
-| `MAY 2024` | Machine Learning Intern | SkillDzire |
-| `MAR 2024` | AI/ML Intern | AICTE EduSkills |
-
-### Certifications
-
-<img src="https://img.shields.io/badge/IBM-Python_for_Data_Science-1F70C1?style=for-the-badge&logo=ibm&logoColor=white">
-<img src="https://img.shields.io/badge/IBM_SkillsBuild-Generative_AI-34434D?style=for-the-badge">
-<img src="https://img.shields.io/badge/Deloitte-Data_Analytics-86BC25?style=for-the-badge">
-<img src="https://img.shields.io/badge/AICTE-AI%2FML_%26_Android-34434D?style=for-the-badge">
-<img src="https://img.shields.io/badge/Infosys_Springboard-MongoDB-007CC3?style=for-the-badge">
-
-<div align="center">
-<img src="assets/section-05.svg" width="100%" alt="05 GitHub activity — Consistency and contributions">
-</div>
-
-<div align="center">
-
-<a href="https://github.com/Raja-Rajeswari-Javvadi">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Raja-Rajeswari-Javvadi&show_icons=true&hide_border=true&bg_color=111827&title_color=F5B86B&icon_color=F5B86B&text_color=E5E7EB&rank_icon=github" alt="GitHub profile statistics">
-</a>
-<a href="https://github.com/Raja-Rajeswari-Javvadi">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raja-Rajeswari-Javvadi&layout=compact&hide_border=true&bg_color=111827&title_color=F5B86B&text_color=E5E7EB" alt="Most used programming languages">
-</a>
+<sub><b>STACK</b>&nbsp;&nbsp;Python · PyQt6 · OpenCV · MAVLink · UDP</sub>
 
 <br>
 
-<img width="96%" src="https://streak-stats.demolab.com?user=Raja-Rajeswari-Javvadi&hide_border=true&background=111827&ring=F5B86B&fire=F5B86B&currStreakLabel=F5B86B&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub contribution streak">
+<img src="./assets/project-2.svg" width="100%" alt="AQUAPULSE, an aquaculture analytics platform">
 
-</div>
+An analytics platform for fish and shrimp detection data.
 
-<sub>GitHub statistics are provided by external services and may occasionally be unavailable.</sub>
+- Detection-data processing and aquaculture analytics
+- Data aggregation and reporting
+- Dashboards and operational insights
 
----
+<sub><b>STACK</b>&nbsp;&nbsp;Python · Pandas · Dash · AI/ML</sub>
 
-<div align="center">
+<br>
 
-<img src="assets/contact-footer.svg" width="100%" alt="Let's build something meaningful together">
+<img src="./assets/project-3.svg" width="100%" alt="Autonomous underwater navigation">
 
-<a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="assets/button-email.svg" width="31%" alt="Email"></a>
-<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="assets/button-linkedin.svg" width="31%" alt="LinkedIn"></a>
-<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="assets/button-portfolio.svg" width="31%" alt="Portfolio"></a>
+Positioning, planning and simulation for autonomous underwater operation.
 
-<br><br>
+- GPS-based positioning and pond boundary mapping
+- Path planning and trajectory tracking
+- ArduSub SITL integration and Gazebo simulation
 
-<sub>GITHUB · LINKEDIN · PORTFOLIO · BUILDING WHAT'S NEXT</sub>
+<sub><b>STACK</b>&nbsp;&nbsp;ArduSub · Gazebo · MAVLink</sub>
 
-</div>
+<br>
+
+<img src="./assets/project-4.svg" width="100%" alt="AI Career Path Recommender">
+
+A web application that turns a skill profile into career guidance.
+
+- Skill profiling and career recommendations
+- Personalized 30/60/90-day learning roadmaps
+
+<sub><b>STACK</b>&nbsp;&nbsp;Python · Flask · Gemini API</sub><br>
+<a href="https://github.com/Raja-Rajeswari-Javvadi/Career-Path-Recommender-Using-Skill-Profiling"><b>Repository&nbsp;→</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://career-path-recommender-using-skill.onrender.com/"><b>Live demo&nbsp;→</b></a>
+
+<br>
+
+<img src="./assets/project-5.svg" width="100%" alt="Smart Document QA">
+
+Question answering grounded in your own documents.
+
+- Semantic retrieval over document content
+- Retrieval-augmented generation pipeline
+
+<sub><b>STACK</b>&nbsp;&nbsp;Python · RAG · FAISS · Hugging Face</sub><br>
+<a href="https://github.com/Raja-Rajeswari-Javvadi/Smart-Document-Question-Answering-System-using-RAG"><b>Repository&nbsp;→</b></a>
+
+<br>
+
+<img src="./assets/project-6.svg" width="100%" alt="VibeCart, an e-commerce frontend">
+
+A responsive e-commerce interface.
+
+- Product browsing and interactive UI
+
+
+<br>
+
+<img src="./assets/signal-flow.gif" width="100%" alt="">
+
+<br>
+
+<img src="./assets/section-04.svg" width="100%" alt="Technology stack">
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Python · Java · JavaScript · SQL |
+| **Data & AI** | Pandas · NumPy · Machine Learning · Generative AI · LLMs · RAG · FAISS · Hugging Face · OpenCV |
+| **Development** | PyQt6 · React · Flask · Node.js · HTML · CSS · Bootstrap · REST APIs |
+| **Databases** | MongoDB · MySQL |
+| **Robotics** | ArduSub · MAVLink · Gazebo · OpenCV · ROV systems |
+| **Tools** | Git · GitHub · VS Code · Postman |
+
+<br>
+
+<img src="./assets/section-05.svg" width="100%" alt="Experience">
+
+### Junior Software Engineer
+**STRATOM Solutions** · Current role
+
+| Internship | Organization |
+| :--- | :--- |
+| Data Science Intern | Nyera |
+| Web Development Intern | SkillDzire |
+| Android Developer Intern | AICTE EduSkills |
+| AI/ML Virtual Intern | AICTE EduSkills |
+
+<br>
+
+<img src="./assets/section-06.svg" width="100%" alt="Education and certifications">
+
+### B.Tech, Computer Science and Engineering (Data Science)
+Sasi Institute of Technology and Engineering · JNTUK · **CGPA 8.84**
+
+| Issuer | Certification |
+| :--- | :--- |
+| IBM | Python for Data Science |
+| IBM SkillsBuild | Introduction to Generative AI |
+| AICTE | AI/ML |
+| AICTE | Android Development |
+| Infosys Springboard | MongoDB |
+| HP | Data Science and Analytics |
+
+<br>
+
+<img src="./assets/section-07.svg" width="100%" alt="GitHub activity">
+
+<p align="center">
+  <a href="https://github.com/Raja-Rajeswari-Javvadi"><img src="https://github-stats-extended.vercel.app/api?username=Raja-Rajeswari-Javvadi&amp;show_icons=true&amp;icon_color=82B4DA&amp;bg_color=0B101A&amp;title_color=E9B567&amp;text_color=F4F0E8&amp;hide_border=true" width="420" alt="GitHub statistics"></a>
+  <a href="https://github.com/Raja-Rajeswari-Javvadi"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Raja-Rajeswari-Javvadi&amp;layout=compact&amp;bg_color=0B101A&amp;title_color=E9B567&amp;text_color=F4F0E8&amp;hide_border=true" width="420" alt="Most used languages"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Raja-Rajeswari-Javvadi"><img src="https://streak-stats.demolab.com?user=Raja-Rajeswari-Javvadi&amp;hide_border=true&amp;background=0B101A&amp;ring=E9B567&amp;fire=E9B567&amp;currStreakLabel=E9B567&amp;currStreakNum=F4F0E8&amp;sideNums=F4F0E8&amp;sideLabels=F4F0E8&amp;dates=9AA7BC" width="640" alt="GitHub contribution streak"></a>
+</p>
+
+<br>
+
+<img src="./assets/contact-footer.svg" width="100%" alt="Let's build something meaningful">
+
+<p align="center">
+  <a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="https://img.shields.io/badge/PORTFOLIO-E9B567?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="https://img.shields.io/badge/LINKEDIN-111A2A?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111A2A?style=for-the-badge&amp;logo=gmail&amp;logoColor=E9B567" alt="Email"></a>
+</p>
