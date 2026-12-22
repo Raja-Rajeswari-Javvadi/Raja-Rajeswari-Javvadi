@@ -1,12 +1,12 @@
-<div align="center">
+ <div align="center">
 
-<img src="assets/profile-hero.svg" alt="Raja Rajeswari Javvadi — Software Engineer" width="100%">
+<img src="./assets/profile-hero.svg" alt="Raja Rajeswari Javvadi — Software Engineer" width="100%">
 
 <br>
 
-<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="assets/button-portfolio.svg" width="31%" alt="Portfolio — Explore my work"></a>
-<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="assets/button-linkedin.svg" width="31%" alt="LinkedIn — Let's connect"></a>
-<a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="assets/button-email.svg" width="31%" alt="Email — Drop me a message"></a>
+<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="./assets/button-portfolio.svg" width="31%" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="./assets/button-linkedin.svg" width="31%" alt="LinkedIn"></a>
+<a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="./assets/button-email.svg" width="31%" alt="Email"></a>
 
 <br><br>
 
@@ -19,12 +19,12 @@
 ---
 
 <div align="center">
-<img src="assets/section-01.svg" width="100%" alt="01 About — Profile and direction">
+<img src="./assets/section-01.svg" width="100%" alt="01 About — Profile and direction">
 </div>
 
 <div align="center">
-<img src="assets/about-card.svg" width="49%" alt="Profile: software with real-world impact">
-<img src="assets/focus-card.svg" width="49%" alt="Current exploration: Python, GenAI, RAG, full-stack and robotics">
+<img src="./assets/about-card.svg" width="49%" alt="Profile: software with real-world impact">
+<img src="./assets/focus-card.svg" width="49%" alt="Current exploration: Python, GenAI, RAG, full-stack and robotics">
 </div>
 
 <table>
@@ -46,7 +46,7 @@ I learn by building, stay curious about unfamiliar technologies, and enjoy turni
 
 <img src="https://img.shields.io/badge/EDUCATION-B.Tech_CSE--Data_Science-202B34?style=flat-square&labelColor=34434D&color=F5B86B" alt="Education">
 <br>
-<img src="https://img.shields.io/badge/CGPA-8.97-202B34?style=flat-square&labelColor=34434D&color=82C6D9" alt="CGPA 8.97">
+<img src="https://img.shields.io/badge/CGPA-8.84-202B34?style=flat-square&labelColor=34434D&color=82C6D9" alt="CGPA 8.84">
 <br>
 <img src="https://img.shields.io/badge/LOCATION-India-202B34?style=flat-square&labelColor=34434D&color=D99A78" alt="Location India">
 
@@ -55,18 +55,20 @@ I learn by building, stay curious about unfamiliar technologies, and enjoy turni
 </table>
 
 <div align="center">
-<img src="assets/signal-flow.gif" width="100%" alt="Animated connected signal nodes">
+<img src="./assets/signal-flow.gif" width="100%" alt="Animated connected signal nodes">
 </div>
 
 <div align="center">
-<img src="assets/section-02.svg" width="100%" alt="02 Selected work — Systems and applications">
+<img src="./assets/section-02.svg" width="100%" alt="02 Selected work — Systems and applications">
 <p><em>A selection of systems and applications I've contributed to or built.</em></p>
 </div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/project-1.svg" width="100%" alt="PULSE project">
+
+<img src="./assets/project-1.svg" width="100%" alt="PULSE project">
+
 **PULSE · ROV monitoring & control**
 
 A desktop application supporting underwater robotic operations.
@@ -82,9 +84,12 @@ A desktop application supporting underwater robotic operations.
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
 <img src="https://img.shields.io/badge/MAVLink-34434D?style=flat-square">
 <img src="https://img.shields.io/badge/UDP-34434D?style=flat-square">
+
 </td>
 <td width="50%" valign="top">
-<img src="assets/project-2.svg" width="100%" alt="AQUAPULSE project">
+
+<img src="./assets/project-2.svg" width="100%" alt="AQUAPULSE project">
+
 **AQUAPULSE · Aquaculture analytics**
 
 An analytics platform that processes fish and shrimp detection data and turns it into operational insights.
@@ -99,11 +104,15 @@ An analytics platform that processes fish and shrimp detection data and turns it
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
 <img src="https://img.shields.io/badge/Dash-008DE4?style=flat-square&logo=plotly&logoColor=white">
 <img src="https://img.shields.io/badge/AI%2FML-34434D?style=flat-square">
+
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
-<img src="assets/project-3.svg" width="100%" alt="Autonomous underwater navigation project">
+
+<img src="./assets/project-3.svg" width="100%" alt="Autonomous underwater navigation project">
+
 **Autonomous underwater navigation**
 
 Navigation software for autonomous underwater vehicle operations.
@@ -118,9 +127,12 @@ Navigation software for autonomous underwater vehicle operations.
 <img src="https://img.shields.io/badge/ArduPilot-34434D?style=flat-square">
 <img src="https://img.shields.io/badge/Gazebo-34434D?style=flat-square">
 <img src="https://img.shields.io/badge/MAVLink-34434D?style=flat-square">
+
 </td>
 <td width="50%" valign="top">
-<img src="assets/project-4.svg" width="100%" alt="AI Career Path Recommender project">
+
+<img src="./assets/project-4.svg" width="100%" alt="AI Career Path Recommender project">
+
 **AI Career Path Recommender**
 
 Analyzes technical skills and recommends relevant career paths with personalized 30/60/90-day learning roadmaps.
@@ -135,8 +147,10 @@ Analyzes technical skills and recommends relevant career paths with personalized
 <img src="https://img.shields.io/badge/Generative_AI-34434D?style=flat-square">
 
 [<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-202B34?style=for-the-badge&logo=github&logoColor=white" alt="Explore repository">](https://github.com/Raja-Rajeswari-Javvadi/Career-Path-Recommender-Using-Skill-Profiling)
+
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -170,7 +184,7 @@ A responsive e-commerce frontend focused on product browsing, interactive compon
 </table>
 
 <div align="center">
-<img src="assets/section-03.svg" width="100%" alt="03 Technology stack — Tools and engineering">
+<img src="./assets/section-03.svg" width="100%" alt="03 Technology stack — Tools and engineering">
 </div>
 
 <table>
@@ -220,8 +234,8 @@ A responsive e-commerce frontend focused on product browsing, interactive compon
 </table>
 
 <div align="center">
-<img src="assets/section-04.svg" width="100%" alt="04 Experience and education — Journey and learning">
-<img src="assets/experience-card.svg" width="100%" alt="Current role and education details">
+<img src="./assets/section-04.svg" width="100%" alt="04 Experience and education — Journey and learning">
+<img src="./assets/experience-card.svg" width="100%" alt="Current role and education details">
 </div>
 
 <table>
@@ -246,7 +260,7 @@ Specialization: Data Science
 
 Sasi Institute of Technology & Engineering · JNTUK
 
-**CGPA · 8.97**
+**CGPA · 8.84**
 
 </td>
 </tr>
@@ -254,25 +268,23 @@ Sasi Institute of Technology & Engineering · JNTUK
 
 ### Internship journey
 
-| PERIOD | ROLE | ORGANIZATION |
-|:--|:--|:--|
-| `JUN 2025` | Data Science Intern | Nyera |
-| `MAY 2025` | Web Development Intern | SkillDzire |
-| `MAR 2025` | Web Development Intern | Oasis Infobyte |
-| `JUN 2024` | Android Developer Intern | AICTE EduSkills |
-| `MAY 2024` | Machine Learning Intern | SkillDzire |
-| `MAR 2024` | AI/ML Intern | AICTE EduSkills |
+| ROLE | ORGANIZATION |
+|:--|:--|
+| Data Science Intern | Nyera |
+| Web Development Intern | SkillDzire |
+| Android Developer Intern | AICTE EduSkills |
+| AI/ML Virtual Intern | AICTE EduSkills |
 
 ### Certifications
 
 <img src="https://img.shields.io/badge/IBM-Python_for_Data_Science-1F70C1?style=for-the-badge&logo=ibm&logoColor=white">
 <img src="https://img.shields.io/badge/IBM_SkillsBuild-Generative_AI-34434D?style=for-the-badge">
-<img src="https://img.shields.io/badge/Deloitte-Data_Analytics-86BC25?style=for-the-badge">
 <img src="https://img.shields.io/badge/AICTE-AI%2FML_%26_Android-34434D?style=for-the-badge">
 <img src="https://img.shields.io/badge/Infosys_Springboard-MongoDB-007CC3?style=for-the-badge">
+<img src="https://img.shields.io/badge/HP-Data_Science_%26_Analytics-0096D6?style=for-the-badge">
 
 <div align="center">
-<img src="assets/section-05.svg" width="100%" alt="05 GitHub activity — Consistency and contributions">
+<img src="./assets/section-05.svg" width="100%" alt="05 GitHub activity — Consistency and contributions">
 </div>
 
 <div align="center">
@@ -296,11 +308,11 @@ Sasi Institute of Technology & Engineering · JNTUK
 
 <div align="center">
 
-<img src="assets/contact-footer.svg" width="100%" alt="Let's build something meaningful together">
+<img src="./assets/contact-footer.svg" width="100%" alt="Let's build something meaningful together">
 
-<a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="assets/button-email.svg" width="31%" alt="Email"></a>
-<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="assets/button-linkedin.svg" width="31%" alt="LinkedIn"></a>
-<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="assets/button-portfolio.svg" width="31%" alt="Portfolio"></a>
+<a href="mailto:rajarajeswarijavvadi@gmail.com"><img src="./assets/button-email.svg" width="31%" alt="Email"></a>
+<a href="https://www.linkedin.com/in/raja-rajeswari-javvadi3/"><img src="./assets/button-linkedin.svg" width="31%" alt="LinkedIn"></a>
+<a href="https://rajarajeswarijavvadi.azurewebsites.net/"><img src="./assets/button-portfolio.svg" width="31%" alt="Portfolio"></a>
 
 <br><br>
 
