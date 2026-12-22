@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="76" viewBox="0 0 310 76">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="310" y2="76" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#202B34"/><stop offset="1" stop-color="#151D25"/>
+ </linearGradient>
+</defs>
+<rect x="1" y="1" width="308" height="74" rx="13" fill="url(#g)" stroke="#79B8D8" stroke-opacity=".58"/>
+<rect x="13" y="13" width="50" height="50" rx="10" fill="#79B8D8" fill-opacity=".14"/>
+<text x="38" y="46" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#79B8D8">in</text>
+<text x="78" y="34" font-family="Arial" font-size="15" font-weight="700" letter-spacing="1" fill="#F5F2EC">LINKEDIN</text>
+<text x="78" y="52" font-family="Arial" font-size="10" letter-spacing=".7" fill="#AAB4BA">LET'S CONNECT</text>
+<path d="M275 38h12m-5 -5 5 5 -5 5" stroke="#79B8D8" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

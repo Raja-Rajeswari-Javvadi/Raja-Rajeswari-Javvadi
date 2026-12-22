@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="150" viewBox="0 0 1100 150">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1100" y2="150"><stop stop-color="#18242C"/><stop offset="1" stop-color="#29231F"/></linearGradient></defs>
+<rect width="1100" height="150" rx="16" fill="url(#bg)"/>
+<circle cx="1010" cy="5" r="115" fill="none" stroke="#F5B86B" stroke-opacity=".2"/>
+<circle cx="1010" cy="5" r="78" fill="none" stroke="#F5B86B" stroke-opacity=".14"/>
+<rect x="30" y="31" width="4" height="82" rx="2" fill="#F5B86B"/>
+<text x="55" y="55" font-family="Arial" font-size="11" font-weight="700" letter-spacing="2.5" fill="#F5B86B">OPEN TO IDEAS / COLLABORATION</text>
+<text x="55" y="91" font-family="Arial" font-size="27" font-weight="700" fill="#F7F4EE">Let's build something meaningful.</text>
+<text x="56" y="119" font-family="Arial" font-size="13" fill="#B9C2C7">Software engineering · Applied AI · Robotics</text>
+<path d="M900 75h105m-9 -9 9 9 -9 9" stroke="#F5B86B" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
