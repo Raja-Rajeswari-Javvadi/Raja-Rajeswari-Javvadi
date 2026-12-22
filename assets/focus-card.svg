@@ -1,3 +1,7 @@
 <p align="center">
-  <img src="./assets/focus-card.svg" width="850" alt="Current exploration"/>
+  <img
+    src="assets/focus-card.svg"
+    alt="Current Focus: Python, GenAI, RAG, Full Stack and Robotics"
+    width="100%"
+  />
 </p>
